@@ -17,6 +17,7 @@
   * [Multistar 5.2Ah](http://www.hobbyking.com/hobbyking/store/uh_viewItem_B.asp?idProduct=64433)
 * Battery management card - be careful with electricity
   * [36-42V 10S 30A LiPo BMS](http://www.batterysupports.com/36v-37v-42v-10s-30a-10x-36v-lithium-ion-lipolymer-battery-bms-p-265.html)
+  * [33.3V 21A 9S](http://www.ebay.com/itm/like/221809130907?ul_noapp=true&chn=ps&lpid=82)
   * [28-30V 8S 30A LiPo BMS](http://www.batterysupports.com/28v-29v-30v-30a-8x-36v-8s-lithium-ion-lipo-battery-bms-pcm-pcb-p-262.html)
 * **Series connector** - make setup easy.
   * [XT90 10AWG](https://www.hobbyking.com/hobbyking/store/uh_viewItem.asp?idProduct=51099)
