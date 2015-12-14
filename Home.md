@@ -18,6 +18,8 @@
 * **Series connector** - make setup easy.
   * [XT90 10AWG](https://www.hobbyking.com/hobbyking/store/uh_viewItem.asp?idProduct=51099)
 * **Relay** - just a small reverse switch.
+* **Voltage step-down** - just one power source.
+  * [DC-DC 12V-48V to 5V 1A/5W](http://www.amazon.com/Puuli-Converter-Voltage-Regulator-Waterproof/dp/B0185ES22A/ref=wl_mb_wl_huc_clickstream_2_dp)
 * **Skateboard** - room for style.
 * **Metal frame** - angle rails with cover, or one rectangular tube.
   * [Angle Aluminum](http://www.onlinemetals.com/merchant.cfm?id=63&step=2&top_cat=60)
