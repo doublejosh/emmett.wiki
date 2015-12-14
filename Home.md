@@ -7,11 +7,11 @@
 * **Accelerometer** - triple axis, ADXL345.
   * [dfRobot](http://www.dfrobot.com/index.php?route=product/product&filter_name=SEN0032&product_id=383#.Vm400WSDFBc)
   * [Adafruit](https://www.adafruit.com/products/1231)
+* **Hub controller** - buy one with the motor.
 * **Hub motor wheel** - 300-500 watts, 36/48v, gearless, 6-9" hub size.
   * [Lunyee 9"](http://www.lunyee.com/News_Show.php?theId=201)
   * [Lunyee 8"](http://www.lunyee.com/News_Show.php?theId=193)
   * [Lunyee 6"](http://lunyee.en.alibaba.com/product/60364201172-220483551/6_24v_250w_DC_brushless_electric_scooter_motor.html)
-* **Hub controller** - buy one with the motor.
 * **Batteries** - 3 cell lipo recommended.
   * [Zippy 4Ah](http://www.hobbyking.com/hobbyking/store/__72362__ZIPPY_Compact_4000mAh_3s_40c_Lipo_Pack_US_Warehouse_.html)
   * [Multistar 5.2Ah](http://www.hobbyking.com/hobbyking/store/uh_viewItem_B.asp?idProduct=64433)
