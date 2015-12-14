@@ -20,6 +20,8 @@
 * **Relay** - just a small reverse switch.
 * **Skateboard** - room for style.
 * **Metal frame** - angle rails with cover, or one rectangular tube.
+  * [Angle Aluminum](http://www.onlinemetals.com/merchant.cfm?id=63&step=2&top_cat=60)
+  * [Rectangular tube](https://www.onlinemetals.com/merchant.cfm?id=1269&step=2&top_cat=60)
 
 ### Prior Inspiration
 Folks have been creating one-wheeled skateboard for a while. Here's some inspiration...
