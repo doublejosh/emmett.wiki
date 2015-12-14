@@ -1,5 +1,6 @@
 ### Parts
 * **Micro-controller** - pick your favorite Arduino.
+
 * **Accelerometer** - triple axis.
 * **Hub motor wheel** - 300-500 watts, 36/48v, gearless, 6-9" hub size.
 * **Hub controller** - buy the commodity.
@@ -28,3 +29,7 @@ Or you could buy one...
 * http://rideonewheel.com
 * http://www.s-walker.com/index.php/en/products/board
 * http://hoverboard.com
+
+-----
+
+Please share your favorite components!
