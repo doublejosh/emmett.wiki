@@ -6,7 +6,7 @@
 * **Batteries** - over 4Ah recommended.
 * **Relay** - just a small reverse switch.
 * **Skateboard** - room for style.
-* **Metal frame** - angle rails with cover, or rectangular tube.
+* **Metal frame** - angle rails with cover, or one rectangular tube.
 
 ### Prior Inspiration
 Folks have been creating one-wheeled skateboard for a while. Here's some inspiration...
