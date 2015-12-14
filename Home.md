@@ -1,8 +1,10 @@
 ### Parts
 * **Micro-controller** - pick your favorite Arduino.
-
 * **Accelerometer** - triple axis.
 * **Hub motor wheel** - 300-500 watts, 36/48v, gearless, 6-9" hub size.
+  * [Lunyee 9"](http://www.lunyee.com/News_Show.php?theId=201)
+  * [Lunyee 8"](http://www.lunyee.com/News_Show.php?theId=193)
+  * [Lunyee 6"](http://lunyee.en.alibaba.com/product/60364201172-220483551/6_24v_250w_DC_brushless_electric_scooter_motor.html)
 * **Hub controller** - buy the commodity.
 * **Batteries** - over 4Ah recommended.
 * **Relay** - just a small reverse switch.
