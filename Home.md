@@ -22,6 +22,7 @@
 * **Series connector** - make setup easy.
   * [XT90 10AWG](https://www.hobbyking.com/hobbyking/store/uh_viewItem.asp?idProduct=51099)
 * **Relay** - just a small reverse switch.
+  * [1 channel 5V solid state (shopping search)](https://www.google.com/search?q=1+Channel+dc+5V+Solid+State+Relay&oq=1+Channel+dc+5V+Solid+State+Relay&aqs=chrome..69i57j69i64j69i60.341j0j9&sourceid=chrome&es_sm=91&ie=UTF-8#q=1+Channel+dc+5V+Solid+State+Relay&tbm=shop)
 * **Voltage step-down** - just one power source.
   * [DC-DC 12V-48V to 5V 1A/5W](http://www.amazon.com/Puuli-Converter-Voltage-Regulator-Waterproof/dp/B0185ES22A/ref=wl_mb_wl_huc_clickstream_2_dp)
   * [USB output](http://www.amazon.com/Converter-Volatge-Regulator-Transformer-Displayer/dp/B016XI9CZQ/ref=sr_1_1)
