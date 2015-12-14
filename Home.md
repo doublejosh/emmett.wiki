@@ -3,7 +3,7 @@
 * **Accelerometer** - triple axis.
 * **Hub motor wheel** - 300-500 watts, 36/48v, gearless, 6-9" hub size.
 * **Hub controller** - buy the commodity.
-* **Batteries** - over 4Ah.
+* **Batteries** - over 4Ah recommended.
 * **Relay** - just a small reverse switch.
 * **Skateboard** - room for style.
 * **Metal frame** - angle rails with cover, or rectangular tube.
