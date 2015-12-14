@@ -1,5 +1,9 @@
 ### Parts
-* **Micro-controller** - pick your favorite Arduino.
+* **Micro-controller** - pick your favorite tiny Arduino.
+  * [Beetle](http://www.dfrobot.com/index.php?route=product/product&product_id=1075#.Vm41SWSDFBc)
+  * [Trinket](https://www.adafruit.com/product/1501)
+  * [Arduino Pro Mini](https://www.sparkfun.com/products/11113)
+  * [Arduino Pro](https://www.sparkfun.com/products/10915)
 * **Accelerometer** - triple axis, ADXL345.
   * [dfRobot](http://www.dfrobot.com/index.php?route=product/product&filter_name=SEN0032&product_id=383#.Vm400WSDFBc)
   * [Adafruit](https://www.adafruit.com/products/1231)
