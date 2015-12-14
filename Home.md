@@ -15,6 +15,8 @@
 * **Batteries** - 3 cell lipo recommended.
   * [Zippy 4Ah](http://www.hobbyking.com/hobbyking/store/__72362__ZIPPY_Compact_4000mAh_3s_40c_Lipo_Pack_US_Warehouse_.html)
   * [Multistar 5.2Ah](http://www.hobbyking.com/hobbyking/store/uh_viewItem_B.asp?idProduct=64433)
+* **Series connector** - make setup easy.
+  * [XT90 10AWG](https://www.hobbyking.com/hobbyking/store/uh_viewItem.asp?idProduct=51099)
 * **Relay** - just a small reverse switch.
 * **Skateboard** - room for style.
 * **Metal frame** - angle rails with cover, or one rectangular tube.
