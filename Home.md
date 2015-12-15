@@ -9,9 +9,9 @@
   * [Adafruit](https://www.adafruit.com/products/1231)
 * **Hub controller** - buy one with the motor.
 * **Hub motor wheel** - 300-500 watts, 36/48v, gearless, 6-9" hub size.
-  * [Lunyee 9"](http://www.lunyee.com/News_Show.php?theId=201)
-  * [Lunyee 8"](http://www.lunyee.com/News_Show.php?theId=193)
-  * [Lunyee 6"](http://lunyee.en.alibaba.com/product/60364201172-220483551/6_24v_250w_DC_brushless_electric_scooter_motor.html)
+  * [Lunyee 9"](http://www.lunyee.com/News_Show.php?theId=201) - beastly
+  * [Lunyee 8"](http://www.lunyee.com/News_Show.php?theId=193) - lite outdoors
+  * [Lunyee 6"](http://lunyee.en.alibaba.com/product/60364201172-220483551/6_24v_250w_DC_brushless_electric_scooter_motor.html) - city
 * **Relay** - small switch, for reverse.
   * [1 channel 5V solid state (shopping search)](https://www.google.com/search?q=1+Channel+dc+5V+Solid+State+Relay&oq=1+Channel+dc+5V+Solid+State+Relay&aqs=chrome..69i57j69i64j69i60.341j0j9&sourceid=chrome&es_sm=91&ie=UTF-8#q=1+Channel+dc+5V+Solid+State+Relay&tbm=shop)
 * **Batteries** - 3+3+4 LiPo cells recommended.
