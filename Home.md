@@ -15,11 +15,15 @@
 * **Batteries** - 3+3+4 LiPo cells recommended.
   * [Zippy 4Ah](http://www.hobbyking.com/hobbyking/store/__72362__ZIPPY_Compact_4000mAh_3s_40c_Lipo_Pack_US_Warehouse_.html)
   * [Multistar 5.2Ah](http://www.hobbyking.com/hobbyking/store/uh_viewItem_B.asp?idProduct=64433)
-* **Battery management (LiPo)** - be careful with electricity
+* **Battery management (LiPo charging)** - be careful with electricity
   * [Tutorial video](https://www.youtube.com/watch?v=7wj-EB4-71M)
   * [10S 36-42V 30A](http://www.batterysupports.com/36v-37v-42v-10s-30a-10x-36v-lithium-ion-lipolymer-battery-bms-p-265.html)
-  * [9S 33.3V 21A](http://www.ebay.com/itm/like/221809130907?ul_noapp=true&chn=ps&lpid=82)
+  * [9S 33.3V 21A](http://www.ebay.com/itm/like/221809130907?ul_noapp=true&chn=ps&lpid=82) Recommended
   * [8S 28-30V 30A](http://www.batterysupports.com/28v-29v-30v-30a-8x-36v-8s-lithium-ion-lipo-battery-bms-pcm-pcb-p-262.html)
+* **Balance leads**
+  * [3S x6 Parallel balance leads](http://www.ebay.com/itm/JST-XH-10-3S-Parallel-Balance-Lead-Harness-Adapter-6-x-JST-XH-G4/141832573510) (just need 3)
+* **Parallel charging board**
+  * [2-6S](http://www.hobbyking.com/hobbyking/store/__14856__HobbyKing_Parallel_charging_Board_for_6_packs_2_6S_XT_60_.html)
 * **Series connector** - make setup easy.
   * [XT90 10AWG](https://www.hobbyking.com/hobbyking/store/uh_viewItem.asp?idProduct=51099)
 * **Relay** - small switch, for reverse.
