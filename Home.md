@@ -24,6 +24,8 @@
   * [3S x6 Parallel balance leads](http://www.ebay.com/itm/JST-XH-10-3S-Parallel-Balance-Lead-Harness-Adapter-6-x-JST-XH-G4/141832573510) (just need 3)
 * **Parallel charging board**
   * [2-6S](http://www.hobbyking.com/hobbyking/store/__14856__HobbyKing_Parallel_charging_Board_for_6_packs_2_6S_XT_60_.html)
+* **Charger**
+  * [3S+11.1V search](https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#tbm=shop&q=charger+3S+11.1V)
 * **Series connector** - make setup easy.
   * [XT90 10AWG](https://www.hobbyking.com/hobbyking/store/uh_viewItem.asp?idProduct=51099)
 * **Relay** - small switch, for reverse.
