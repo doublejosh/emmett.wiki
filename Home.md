@@ -38,7 +38,7 @@
   * [Angle Aluminum](http://www.onlinemetals.com/merchant.cfm?id=63&step=2&top_cat=60)
   * [Rectangular tube](https://www.onlinemetals.com/merchant.cfm?id=1269&step=2&top_cat=60)
 
-**Approx price:** $374
+**Approx price:** $375
 
 -----
 
