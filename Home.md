@@ -16,6 +16,7 @@
   * [Zippy 4Ah](http://www.hobbyking.com/hobbyking/store/__72362__ZIPPY_Compact_4000mAh_3s_40c_Lipo_Pack_US_Warehouse_.html)
   * [Multistar 5.2Ah](http://www.hobbyking.com/hobbyking/store/uh_viewItem_B.asp?idProduct=64433)
 * **Battery management (LiPo)** - be careful with electricity
+  * [Tutorial video](https://www.youtube.com/watch?v=7wj-EB4-71M)
   * [10S 36-42V 30A](http://www.batterysupports.com/36v-37v-42v-10s-30a-10x-36v-lithium-ion-lipolymer-battery-bms-p-265.html)
   * [9S 33.3V 21A](http://www.ebay.com/itm/like/221809130907?ul_noapp=true&chn=ps&lpid=82)
   * [8S 28-30V 30A](http://www.batterysupports.com/28v-29v-30v-30a-8x-36v-8s-lithium-ion-lipo-battery-bms-pcm-pcb-p-262.html)
