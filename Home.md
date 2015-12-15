@@ -22,8 +22,9 @@
   * [8S 28-30V 30A](http://www.batterysupports.com/28v-29v-30v-30a-8x-36v-8s-lithium-ion-lipo-battery-bms-pcm-pcb-p-262.html)
 * **Balance leads**
   * [3S x6 Parallel balance leads](http://www.ebay.com/itm/JST-XH-10-3S-Parallel-Balance-Lead-Harness-Adapter-6-x-JST-XH-G4/141832573510) (just need 3)
-* **Parallel charging board**
-  * [2-6S](http://www.hobbyking.com/hobbyking/store/__14856__HobbyKing_Parallel_charging_Board_for_6_packs_2_6S_XT_60_.html)
+* **Parallel charging**
+  * [2-6S parallel board](http://www.hobbyking.com/hobbyking/store/__14856__HobbyKing_Parallel_charging_Board_for_6_packs_2_6S_XT_60_.html)
+  * [3x3S 11.1V splitter](http://www.banggood.com/DYX-0010-11_1V-3S-Battery-Charging-Charge-Cable-3-In-1-For-QAV250-GE260-p-979384.html)
 * **Charger**
   * [3S+11.1V search](https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#tbm=shop&q=charger+3S+11.1V)
 * **Series connector** - make setup easy.
