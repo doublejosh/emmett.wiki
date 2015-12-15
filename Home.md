@@ -1,4 +1,4 @@
-### Parts
+### Parts ideas
 * **Micro-controller** - pick your favorite tiny Arduino.
   * [Beetle](http://www.dfrobot.com/index.php?route=product/product&product_id=1075#.Vm41SWSDFBc)
   * [Trinket](https://www.adafruit.com/product/1501)
@@ -36,6 +36,8 @@
 * **Metal frame** - angle rails with cover, or one rectangular tube.
   * [Angle Aluminum](http://www.onlinemetals.com/merchant.cfm?id=63&step=2&top_cat=60)
   * [Rectangular tube](https://www.onlinemetals.com/merchant.cfm?id=1269&step=2&top_cat=60)
+
+-----
 
 ### Prior Inspiration
 Folks have been creating one-wheeled skateboard for a while. Here's some inspiration...
