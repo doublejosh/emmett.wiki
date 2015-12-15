@@ -19,12 +19,12 @@
   * [Tutorial video](https://www.youtube.com/watch?v=7wj-EB4-71M)
   * [10S 36-42V 30A](http://www.batterysupports.com/36v-37v-42v-10s-30a-10x-36v-lithium-ion-lipolymer-battery-bms-p-265.html)
   * [9S 33.3V 21A](http://www.ebay.com/itm/like/221809130907?ul_noapp=true&chn=ps&lpid=82) Recommended
-  * [8S 28-30V 30A](http://www.batterysupports.com/28v-29v-30v-30a-8x-36v-8s-lithium-ion-lipo-battery-bms-pcm-pcb-p-262.html)
-* **Balance leads**
-  * [3S x6 Parallel balance leads](http://www.ebay.com/itm/JST-XH-10-3S-Parallel-Balance-Lead-Harness-Adapter-6-x-JST-XH-G4/141832573510) (just need 3)
-* **Parallel charging**
+* Series charging - fast, on-board
+  * [Balance BMS 9S](http://www.ebay.com/itm/like/221809130907?ul_noapp=true&chn=ps&lpid=82)
+* **Parallel charging** - safer, slow, annoying.
   * [2-6S parallel board](http://www.hobbyking.com/hobbyking/store/__14856__HobbyKing_Parallel_charging_Board_for_6_packs_2_6S_XT_60_.html)
   * [3x3S 11.1V splitter](http://www.banggood.com/DYX-0010-11_1V-3S-Battery-Charging-Charge-Cable-3-In-1-For-QAV250-GE260-p-979384.html)
+  * [3S x6 balance leads](http://www.ebay.com/itm/JST-XH-10-3S-Parallel-Balance-Lead-Harness-Adapter-6-x-JST-XH-G4/141832573510) (just need 3)
 * **Charger**
   * [3S 11.1V search](https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#tbm=shop&q=charger+3S+11.1V)
 * **Series connector** - make setup easy.
