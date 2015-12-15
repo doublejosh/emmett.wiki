@@ -27,7 +27,7 @@
   * [2-6S parallel board](http://www.hobbyking.com/hobbyking/store/__14856__HobbyKing_Parallel_charging_Board_for_6_packs_2_6S_XT_60_.html)
   * [3x3S 11.1V splitter](http://www.banggood.com/DYX-0010-11_1V-3S-Battery-Charging-Charge-Cable-3-In-1-For-QAV250-GE260-p-979384.html)
 * **Charger**
-  * [3S 11.1V search](https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#tbm=shop&q=charger+3S+11.1V)
+  * [12 lipo charger search](https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#tbm=shop&q=charger+36V+lipo)
 * **Voltage step-down** - just one power source.
   * [DC-DC 12V-48V to 5V 1A/5W](http://www.amazon.com/Puuli-Converter-Voltage-Regulator-Waterproof/dp/B0185ES22A/ref=wl_mb_wl_huc_clickstream_2_dp)
   * [USB output](http://www.amazon.com/Converter-Volatge-Regulator-Transformer-Displayer/dp/B016XI9CZQ/ref=sr_1_1)
