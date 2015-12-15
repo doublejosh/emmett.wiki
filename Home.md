@@ -19,9 +19,9 @@
   * [Multistar 5.2Ah](http://www.hobbyking.com/hobbyking/store/uh_viewItem_B.asp?idProduct=64433)
 * **Series connector** - make setup easy.
   * [XT90 10AWG](https://www.hobbyking.com/hobbyking/store/uh_viewItem.asp?idProduct=51099)
-* **Series charging** - fast, on-board, be careful
+* **Series charging** - fast, on-board, be careful.
   * [10S 36-42V 30A](http://www.batterysupports.com/36v-37v-42v-10s-30a-10x-36v-lithium-ion-lipolymer-battery-bms-p-265.html)
-  * [9S 33.3V 21A](http://www.ebay.com/itm/like/221809130907?ul_noapp=true&chn=ps&lpid=82) Recommended
+  * [9S 33.3V 21A](http://www.ebay.com/itm/like/221809130907?ul_noapp=true&chn=ps&lpid=82)
 * **Parallel charging** - safer, slow, annoying.
   * [Tutorial video](https://www.youtube.com/watch?v=7wj-EB4-71M)
   * [2-6S parallel board](http://www.hobbyking.com/hobbyking/store/__14856__HobbyKing_Parallel_charging_Board_for_6_packs_2_6S_XT_60_.html)
