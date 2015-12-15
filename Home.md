@@ -59,9 +59,9 @@ Folks have been creating one-wheeled skateboard for a while. Here's some inspira
 
 Or you could buy one...
 
-* http://rideonewheel.com - $1500
-* http://www.s-walker.com/index.php/en/products/board - $880
-* http://hoverboard.com - $3000 - $10,000
+* [One-Wheel](http://rideonewheel.com) - $1500
+* [S-Walker](http://www.s-walker.com/index.php/en/products/board) - $880
+* ["Hoverboard"](http://hoverboard.com) - $3000 - $10,000
 
 -----
 
