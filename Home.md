@@ -1,3 +1,7 @@
+This is an open-source effort to make a diy one-wheel, motion control, self-balancing, electric skateboard possible for myself and others.  Please help if you've always wanted a hoverboard and want even more to build your own.
+
+Still problems to solve: https://github.com/doublejosh/emmett/issues
+
 ### Parts ideas
 * **Micro-controller** - pick your favorite tiny Arduino.
   * [Beetle](http://www.dfrobot.com/index.php?route=product/product&product_id=1075#.Vm41SWSDFBc)
