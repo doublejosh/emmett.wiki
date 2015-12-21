@@ -7,7 +7,7 @@ There are several adjustments you may want to tweak, defaults are listed here.
 
 | Variable           | Default |                                                                                  |
 |:-------------------|:-------:|----------------------------------------------------------------------------------|
-| `minPowerAngle`    |    3°   | The minimum angle (degrees) where the motor power will turn on (absolute value). |
+| `minPowerAngle`    |    3°   | The minimum angle where the motor power will turn on (absolute value).           |
 | `maxPowerAngle`    |   20°   | The angle that sets the motor at top speed, above this is assumed a crash.       |
 | `powerDelayAngle`  |    9°   | When stepping onboard, the angle range required to start the motor.              |
 | `powerDelay`       |  1000ms | Time delay for the above wait period, rider must stay level to start.            |
