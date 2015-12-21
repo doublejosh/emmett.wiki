@@ -16,6 +16,8 @@ There are several adjustments you may want to tweak, defaults are listed here.
 | `maxThrottleVolts` |   4.7v  | Maximum throttle voltage level, top speed.                                       |
 | `readDelay`        |   20ms  | Program running speed delay (ms).                                                |
 
+-----
+
 ### Parts ideas
 * **Micro-controller** - pick your favorite tiny Arduino.
   * [Beetle](http://www.dfrobot.com/index.php?route=product/product&product_id=1075#.Vm41SWSDFBc)
