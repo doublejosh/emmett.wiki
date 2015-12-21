@@ -4,14 +4,30 @@ Still problems to solve: https://github.com/doublejosh/emmett/issues
 
 ### Adjustment variables
 There are several adjustments you may want to tweak, defaults are listed here.
-* `minPowerAngle = 3` -- The minimum angle (degrees) where the motor power will turn on (absolute value).
-* `maxPowerAngle = 20;` -- The angle that sets the motor at top speed, above this is assumed a crash.
-* `powerDelayAngle = 9` -- When stepping onboard, the angle range required to start the motor.
-* `powerDelay = 1000` -- Time delay for the above wait period, rider must stay level to start (ms).
-* `powerOffDelay = 3000` -- Time delay when out of bounds to be considered crashed or resting (ms).
-* `minThrottleVolts = 0.3` -- Minimum throttle voltage level.
-* `maxThrottleVolts = 4.7` -- Maximum throttle voltage level, top speed.
-* `readDelay = 20` -- Program running speed delay (ms).
+
+`minPowerAngle = 3`
+The minimum angle (degrees) where the motor power will turn on (absolute value).
+
+`maxPowerAngle = 20;`
+The angle that sets the motor at top speed, above this is assumed a crash.
+
+`powerDelayAngle = 9`
+When stepping onboard, the angle range required to start the motor.
+
+`powerDelay = 1000`
+Time delay for the above wait period, rider must stay level to start (ms).
+
+`powerOffDelay = 3000`
+Time delay when out of bounds to be considered crashed or resting (ms).
+
+`minThrottleVolts = 0.3`
+Minimum throttle voltage level.
+
+`maxThrottleVolts = 4.7`
+Maximum throttle voltage level, top speed.
+
+`readDelay = 20`
+Program running speed delay (ms).
 
 ### Parts ideas
 * **Micro-controller** - pick your favorite tiny Arduino.
