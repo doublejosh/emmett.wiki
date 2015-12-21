@@ -6,7 +6,7 @@ Still problems to solve: https://github.com/doublejosh/emmett/issues
 There are several adjustments you may want to tweak, defaults are listed here.
 
 | Variable           | Default |                                                                                  |
-|--------------------|:-------:|----------------------------------------------------------------------------------|
+|:-------------------|:-------:|----------------------------------------------------------------------------------|
 | `minPowerAngle`    |    3°   | The minimum angle (degrees) where the motor power will turn on (absolute value). |
 | `maxPowerAngle`    |   20°   | The angle that sets the motor at top speed, above this is assumed a crash.       |
 | `powerDelayAngle`  |    9°   | When stepping onboard, the angle range required to start the motor.              |
