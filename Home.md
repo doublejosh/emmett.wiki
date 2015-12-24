@@ -19,7 +19,7 @@ There are several adjustments you may want to tweak, defaults are listed here.
 
 -----
 
-### Parts ideas
+### Components
 * **Micro-controller** - pick your favorite tiny Arduino.
   * [Beetle](http://www.dfrobot.com/index.php?route=product/product&product_id=1075#.Vm41SWSDFBc)
   * [Trinket](https://www.adafruit.com/product/1501)
@@ -34,6 +34,7 @@ There are several adjustments you may want to tweak, defaults are listed here.
   * [Lunyee 8"](http://www.lunyee.com/News_Show.php?theId=193) - lite outdoors
   * [Lunyee 6"](http://lunyee.en.alibaba.com/product/60364201172-220483551/6_24v_250w_DC_brushless_electric_scooter_motor.html) - city
 * **Relay** - small switch, for reverse.
+  * [Tutorial](https://developer.mbed.org/users/4180_1/notebook/ssr-breakout-boards/)
   * [1 channel 5V solid state relay search](https://www.google.com/search?q=1+Channel+dc+5V+Solid+State+Relay&oq=1+Channel+dc+5V+Solid+State+Relay&aqs=chrome..69i57j69i64j69i60.341j0j9&sourceid=chrome&es_sm=91&ie=UTF-8#q=1+Channel+dc+5V+Solid+State+Relay&tbm=shop)
 * **Batteries** - 3 x (3S x 4v) LiPo cells recommended.
   * [Zippy 4Ah](http://www.hobbyking.com/hobbyking/store/__72362__ZIPPY_Compact_4000mAh_3s_40c_Lipo_Pack_US_Warehouse_.html)
