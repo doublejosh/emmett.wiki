@@ -2,12 +2,8 @@ This is an open-source effort to make a diy one-wheel, motion control, self-bala
 
 Still problems to solve: https://github.com/doublejosh/emmett/issues
 
------
-
 # [[Adjustment variables]]
 # [[Components]]
-
------
 
 ### Prior Inspiration
 Folks have been creating one-wheeled skateboard for a while. Here's some inspiration...
