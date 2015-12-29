@@ -1,5 +1,7 @@
 Finding the parts is at least 1/3 of the battle...
 
+**Approx price:** $400
+
 * **Micro-controller** - pick your favorite tiny Arduino.
   * [Beetle](http://www.dfrobot.com/index.php?route=product/product&product_id=1075#.Vm41SWSDFBc)
   * [Trinket](https://www.adafruit.com/product/1501) - only 5.2K RAM, too small for current program
@@ -49,5 +51,3 @@ Finding the parts is at least 1/3 of the battle...
 * **Metal frame** - angle rails with cover, or one rectangular tube.
   * [Angle Aluminum](http://www.onlinemetals.com/merchant.cfm?id=63&step=2&top_cat=60)
   * [Rectangular tube](https://www.onlinemetals.com/merchant.cfm?id=1269&step=2&top_cat=60)
-
-**Approx price:** $400
