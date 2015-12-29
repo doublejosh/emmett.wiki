@@ -22,7 +22,7 @@ There are several adjustments you may want to tweak, defaults are listed here.
 ### Components
 * **Micro-controller** - pick your favorite tiny Arduino.
   * [Beetle](http://www.dfrobot.com/index.php?route=product/product&product_id=1075#.Vm41SWSDFBc)
-  * [Trinket](https://www.adafruit.com/product/1501)
+  * [Trinket](https://www.adafruit.com/product/1501) - only 5.2K RAM, too small for current program
   * [Arduino Pro Mini](https://www.sparkfun.com/products/11113)
   * [Arduino Pro](https://www.sparkfun.com/products/10915)
 * **Accelerometer** - triple axis, ADXL345.
