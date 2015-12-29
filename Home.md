@@ -29,6 +29,14 @@ There are several adjustments you may want to tweak, defaults are listed here.
   * [dfRobot](http://www.dfrobot.com/index.php?route=product/product&filter_name=SEN0032&product_id=383#.Vm400WSDFBc)
   * [Adafruit](https://www.adafruit.com/products/1231)
 * **Hub controller** - buy one with the motor.
+  * Best results when bought with motor for wiring match.
+  * Be SURE to get reverse capable!
+  * Options:
+    * (raw board for experts](http://www.ebay.com/itm/12V-36V-500W-Brushless-Motor-Controller-Hall-Motor-Balanced-Car-Driver-Board-/271747660399?hash=item3f456c3a6f:g:AHkAAOSw-W5UvnVE)
+    * [scooter controller](http://tncscooters.com/index.php?route=product/product&product_id=181)
+    * [nice 36v selection - get reverse](http://www.electricscooterparts.com/speedcontrollers36volt.html) - little expensive
+    * [alibaba search](http://www.alibaba.com/trade/search?fsb=y&IndexArea=product_en&CatId=&SearchText=36v+brushless+controller+reverse)
+    * [eBay search](http://www.ebay.com/sch/i.html?_from=R40&_trksid=p2050601.m570.l1313.TR0.TRC0.H0.X36v+brushless+controller+reverse.TRS0&_nkw=36v+brushless+controller+reverse&_sacat=0)
 * **Hub motor wheel** - 300-500 watts, 36/48v, gearless, 6-9" hub size.
   * [Lunyee 9"](http://www.lunyee.com/News_Show.php?theId=201) - beastly
   * [Lunyee 8"](http://www.lunyee.com/News_Show.php?theId=193) - lite outdoors
