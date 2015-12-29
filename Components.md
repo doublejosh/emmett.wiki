@@ -1,6 +1,6 @@
 Finding the parts is at least 1/3 of the battle...
-
 **Approx price:** $400
+
 
 * **Micro-controller** - pick your favorite tiny Arduino.
   * [Beetle](http://www.dfrobot.com/index.php?route=product/product&product_id=1075#.Vm41SWSDFBc)
