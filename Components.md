@@ -20,9 +20,9 @@ Finding the parts is at least 1/3 of the battle...
     * [alibaba search](http://www.alibaba.com/trade/search?fsb=y&IndexArea=product_en&CatId=&SearchText=36v+brushless+controller+reverse)
     * [eBay search](http://www.ebay.com/sch/i.html?_from=R40&_trksid=p2050601.m570.l1313.TR0.TRC0.H0.X36v+brushless+controller+reverse.TRS0&_nkw=36v+brushless+controller+reverse&_sacat=0)
 * **Hub motor wheel** - 300-500 watts, 36/48v, gearless, 6-9" hub size.
-  * [Lunyee 9"](http://www.lunyee.com/News_Show.php?theId=201) - beastly
-  * [Lunyee 8"](http://www.lunyee.com/News_Show.php?theId=193) - lite outdoors
-  * [Lunyee 6"](http://lunyee.en.alibaba.com/product/60364201172-220483551/6_24v_250w_DC_brushless_electric_scooter_motor.html) - city
+  * [Lunyee 9"](http://www.lunyee.com/News_Show.php?theId=201) - beast
+  * [Lunyee 8"](http://www.lunyee.com/News_Show.php?theId=193) - light load off road
+  * [Lunyee 6"](http://lunyee.en.alibaba.com/product/60364201172-220483551/6_24v_250w_DC_brushless_electric_scooter_motor.html) - tiny in the city
 * **Relay** - small switch, for reverse.
   * [Tutorial](https://developer.mbed.org/users/4180_1/notebook/ssr-breakout-boards/)
   * [1 channel 5V solid state relay search](https://www.google.com/search?q=1+Channel+dc+5V+Solid+State+Relay&oq=1+Channel+dc+5V+Solid+State+Relay&aqs=chrome..69i57j69i64j69i60.341j0j9&sourceid=chrome&es_sm=91&ie=UTF-8#q=1+Channel+dc+5V+Solid+State+Relay&tbm=shop)
