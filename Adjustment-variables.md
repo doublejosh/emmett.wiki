@@ -1,4 +1,4 @@
-There are several adjustments you may want to tweak, defaults are listed here.
+The entire ride experience is controlled via accelerometer, motor on/off and speed. There are several adjustments you may want to tweak as you learn or improve the defaults.
 
 | Variable           |                                                                                  |
 |:-------------------|----------------------------------------------------------------------------------|
