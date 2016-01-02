@@ -10,7 +10,6 @@ Finding the parts is at least 1/3 of the battle...
 * **Accelerometer** - triple axis, ADXL345.
   * [dfRobot](http://www.dfrobot.com/index.php?route=product/product&filter_name=SEN0032&product_id=383#.Vm400WSDFBc)
   * [Adafruit](https://www.adafruit.com/products/1231)
-  * Accelerometer will reset origin when uploading to the Arduino.
 * **Hub controller** - buy one with the motor.
   * Best results when bought with motor for wiring match.
   * Be SURE to get reverse capable!
