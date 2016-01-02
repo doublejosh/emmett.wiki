@@ -5,7 +5,7 @@ Finding the parts is at least 1/3 of the battle...
 * **Micro-controller** - pick your favorite tiny Arduino.
   * [Beetle](http://www.dfrobot.com/index.php?route=product/product&product_id=1075#.Vm41SWSDFBc)
   * [Trinket](https://www.adafruit.com/product/1501) - only 5.2K RAM, too small for current program
-  * [Arduino Pro Mini](https://www.sparkfun.com/products/11113)
+  * [Arduino Pro Mini](https://www.sparkfun.com/products/11113) - (more info)[https://www.arduino.cc/en/Main/ArduinoBoardProMini]
   * [Arduino Pro](https://www.sparkfun.com/products/10915)
 * **Accelerometer** - triple axis, ADXL345.
   * [dfRobot](http://www.dfrobot.com/index.php?route=product/product&filter_name=SEN0032&product_id=383#.Vm400WSDFBc)
