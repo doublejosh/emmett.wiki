@@ -10,4 +10,6 @@ The entire ride experience is controlled via accelerometer, motor on/off and spe
 | `maxTiltAngle`     | The sideways angle that shuts off the motor immediately.                         |
 | `minThrottleVolts` | Minimum throttle voltage level.                                                  |
 | `maxThrottleVolts` | Maximum throttle voltage level, top speed.                                       |
+| `pitchAdjust`      | Forward-back angle offset to calibrate accelerometer.                            |
+| `rollAdjust`       | Sideways roll angle offset to calibrate accelerometer.                           |
 | `readDelay`        | Program running speed delay.                                                     |
