@@ -7,7 +7,7 @@ Finding the parts is at least 1/3 of the battle...
   * [Trinket](https://www.adafruit.com/product/1501) - only 5.2K RAM, too small for current program
   * [Arduino Pro Mini](https://www.sparkfun.com/products/11113) - [more info](https://www.arduino.cc/en/Main/ArduinoBoardProMini)
   * [Arduino Pro](https://www.sparkfun.com/products/10915)
-* **Accelerometer** - triple axis, ADXL345.
+* **Accelerometer** - triple axis, I2C/SPI ADXL345.
   * [dfRobot](http://www.dfrobot.com/index.php?route=product/product&filter_name=SEN0032&product_id=383#.Vm400WSDFBc)
   * [Adafruit](https://www.adafruit.com/products/1231)
 * **Hub controller** - buy one with the motor.
@@ -23,8 +23,9 @@ Finding the parts is at least 1/3 of the battle...
   * [Lunyee 9"](http://www.lunyee.com/News_Show.php?theId=201) - beast
   * [Lunyee 8"](http://www.lunyee.com/News_Show.php?theId=193) - light load off road
   * [Lunyee 6"](http://lunyee.en.alibaba.com/product/60364201172-220483551/6_24v_250w_DC_brushless_electric_scooter_motor.html) - tiny in the city
-* **Digital to Analog**
-  * [MCP4725 Adafruit](https://www.adafruit.com/products/935) - PWM makes throttle jumpy.
+* **Digital to Analog** I2C, MCP4725 (PWM makes throttle jumpy).
+  * [Adafruit](https://www.adafruit.com/products/935)
+  * [SparkFun](https://www.sparkfun.com/products/12918)
 * **Relay** - small switch, for reverse.
   * [Tutorial](https://developer.mbed.org/users/4180_1/notebook/ssr-breakout-boards/)
   * [1 channel 5V solid state relay search](https://www.google.com/search?q=1+Channel+dc+5V+Solid+State+Relay&oq=1+Channel+dc+5V+Solid+State+Relay&aqs=chrome..69i57j69i64j69i60.341j0j9&sourceid=chrome&es_sm=91&ie=UTF-8#q=1+Channel+dc+5V+Solid+State+Relay&tbm=shop)
