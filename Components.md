@@ -26,6 +26,7 @@ Finding the parts is at least 1/3 of the battle...
 * **Digital to Analog** I2C, MCP4725 (PWM makes throttle jumpy).
   * [Adafruit](https://www.adafruit.com/products/935)
   * [SparkFun](https://www.sparkfun.com/products/12918)
+  * [hookup diagram](http://www.drotek.fr/photos/drotek%20-%20MPU6050-%20arduino%20I2C.jpg)
 * **Relay** - small switch, for reverse.
   * [Tutorial](https://developer.mbed.org/users/4180_1/notebook/ssr-breakout-boards/)
   * [1 channel 5V solid state relay search](https://www.google.com/search?q=1+Channel+dc+5V+Solid+State+Relay&oq=1+Channel+dc+5V+Solid+State+Relay&aqs=chrome..69i57j69i64j69i60.341j0j9&sourceid=chrome&es_sm=91&ie=UTF-8#q=1+Channel+dc+5V+Solid+State+Relay&tbm=shop)
