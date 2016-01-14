@@ -55,3 +55,6 @@ Finding the parts is at least 1/3 of the battle...
 * **Metal frame** - angle rails with cover, or one rectangular tube.
   * [Angle Aluminum](http://www.onlinemetals.com/merchant.cfm?id=63&step=2&top_cat=60)
   * [Rectangular tube](https://www.onlinemetals.com/merchant.cfm?id=1269&step=2&top_cat=60)
+* **Latching Button** - time for style
+  * [Red LED 2A/36VDC](http://www.amazon.com/gp/product/B011ZO1JN6?psc=1&redirect=true&ref_=ox_sc_act_title_3&smid=A7LLRK3RFF6PD)
+  * [Blue LED 2A/36VDC](http://www.amazon.com/gp/product/B0062P5GZG/ref=s9_simh_gw_g328_i3_r?pf_rd_m=ATVPDKIKX0DER&pf_rd_s=desktop-2&pf_rd_r=0FBMWJTN4YT4A5GTMW91&pf_rd_t=36701&pf_rd_p=2091268722&pf_rd_i=desktop)
