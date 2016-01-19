@@ -1,7 +1,7 @@
 #### Fabrication
 1. Cut two box tube sections.
 1. Cut to length and drill bolt holes in side rails.
-1. Drill axle hole in side rail.
+1. Drill axle hole in side rail. Lock washer recommended.
 1. Assemble tubes, rail and motor. Spacers may be necessary for motor/tube width.
 1. Measure and cut deck hole for motor. Balance over centering.
 1. Drill/tap deck mount holes into tube.
