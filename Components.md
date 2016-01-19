@@ -35,7 +35,7 @@ Finding the parts is at least 1/3 of the battle...
   * [Multistar 5.2Ah](http://www.hobbyking.com/hobbyking/store/uh_viewItem_B.asp?idProduct=64433)
 * **Series connector** - make setup easy.
   * [XT90 10AWG](https://www.hobbyking.com/hobbyking/store/uh_viewItem.asp?idProduct=51099)
-* **Series charging** - fast, on-board, be careful.
+* **Series charging** - fast, on-board, be careful. (recommended)
   * [Tutorial](http://neptronix.org/posts/lipotutorial.html)
   * [9S BMS card](http://www.ebay.com/itm/like/221809130907?ul_noapp=true&chn=ps&lpid=82)
   * [9S BMS card](http://bestechpower.com/333v9spcmbmspcbforli-ionli-polymerbatterypack/PCM-D124.html)
