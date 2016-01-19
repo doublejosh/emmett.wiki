@@ -19,7 +19,9 @@
 * Wire batteries to BMS card (series charging only).
 * Wire BMS to charger, and motor/arduino (series charging only).
 
-Still todo...
+-----
+
+## Still todo
 * Mount ADXL345 on board.
 * Spin motor on new controller. Probably an e-lock.
 * BMS wiring.
