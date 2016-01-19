@@ -8,6 +8,10 @@ Still todo...
 * Shorten motor power cord.
 * Wire 3-position power-select to switch.
 * Drill power button hole.
+* Create surface shape.
+* Cut surface cover.
+* Cut grip tape.
+* Mount grip tape.
 
 ### Decoration
 * Drill LED wire hole.
