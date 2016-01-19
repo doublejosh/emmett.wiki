@@ -1,5 +1,3 @@
-(plenty missing)
-
 #### Fabrication
 * Cut two box tube sections.
 * Cut to length and drill bolt holes in side rails.
