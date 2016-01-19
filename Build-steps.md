@@ -17,4 +17,4 @@ Still todo...
 
 ### Bonus
 * Drill power adjust switch hole.
-* Wire power adjust switch, [3 Pin ON/OFF/ON Waterproof Switch](http://www.amazon.com/gp/product/B00XBFWDV0?psc=1&redirect=true&ref_=oh_aui_detailpage_o03_s00).
+* Wire power adjust switch, [3-position waterproof wwitch](http://www.amazon.com/gp/product/B00XBFWDV0?psc=1&redirect=true&ref_=oh_aui_detailpage_o03_s00).
