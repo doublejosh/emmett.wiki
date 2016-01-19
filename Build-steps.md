@@ -16,8 +16,8 @@ Still todo...
 ### Decoration
 * Drill LED wire hole.
 * Mount [waterproof 12v RGB LED strips](http://www.amazon.com/gp/product/B00MGMUG72?psc=1&redirect=true&ref_=oh_aui_detailpage_o00_s00).
-* Wire LEDs to board.
-* Wire 36v to 12v step-down.
+* Wire LEDs to board, using [N-channel MOSFETs](http://www.amazon.com/gp/product/B01278UY9O?psc=1&redirect=true&ref_=oh_aui_detailpage_o01_s00) and resisters.
+* Wire [36v to 12v step-down](https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=36+to+12V+Buck+Step+Down+Power+Supply+Voltage+Regulators&tbm=shop).
 
 ### Bonus
 * Drill power adjust switch hole.
