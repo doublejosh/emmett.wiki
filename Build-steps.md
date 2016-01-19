@@ -11,7 +11,7 @@ Still todo...
 
 ### Decoration
 * Drill LED wire hole.
-* Mount [waterproof 12v RGB LED strips](http://www.amazon.com/gp/product/B00MGMUG72?psc=1&redirect=true&ref_=oh_aui_detailpage_o00_s00)
+* Mount [waterproof 12v RGB LED strips](http://www.amazon.com/gp/product/B00MGMUG72?psc=1&redirect=true&ref_=oh_aui_detailpage_o00_s00).
 * Wire LEDs to board.
 * Wire 36v to 12v step-down.
 
