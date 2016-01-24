@@ -1,15 +1,6 @@
-Finding the parts is at least 1/3 of the battle...
-**Approx price:** $400
+Finding the parts is at least 1/3 of the battle. **Approx price:** $400
 
-
-* **Micro-controller** - pick your favorite tiny Arduino.
-  * [Beetle](http://www.dfrobot.com/index.php?route=product/product&product_id=1075#.Vm41SWSDFBc)
-  * [Trinket](https://www.adafruit.com/product/1501) - only 5.2K RAM, too small for current program
-  * [Arduino Pro Mini](https://www.sparkfun.com/products/11113) - [more info](https://www.arduino.cc/en/Main/ArduinoBoardProMini)
-  * [Arduino Pro](https://www.sparkfun.com/products/10915)
-* **Accelerometer** - triple axis, I2C/SPI ADXL345.
-  * [dfRobot](http://www.dfrobot.com/index.php?route=product/product&filter_name=SEN0032&product_id=383#.Vm400WSDFBc)
-  * [Adafruit](https://www.adafruit.com/products/1231)
+### Motor and Power
 * **Hub controller** - buy one with the motor.
   * Best results when bought with motor for wiring match.
   * Be SURE to get reverse capable!
@@ -23,13 +14,6 @@ Finding the parts is at least 1/3 of the battle...
   * [Lunyee 9"](http://www.lunyee.com/News_Show.php?theId=201) - beast
   * [Lunyee 8"](http://www.lunyee.com/News_Show.php?theId=193) - light load off road
   * [Lunyee 6"](http://lunyee.en.alibaba.com/product/60364201172-220483551/6_24v_250w_DC_brushless_electric_scooter_motor.html) - tiny in the city
-* **Digital to Analog** I2C, MCP4725 (PWM makes throttle jumpy).
-  * [Adafruit](https://www.adafruit.com/products/935)
-  * [SparkFun](https://www.sparkfun.com/products/12918)
-  * [hookup diagram](http://www.drotek.fr/photos/drotek%20-%20MPU6050-%20arduino%20I2C.jpg)
-* **Relay** - small switch, for reverse.
-  * [Tutorial](https://developer.mbed.org/users/4180_1/notebook/ssr-breakout-boards/)
-  * [1 channel 5V solid state relay search](https://www.google.com/search?q=1+Channel+dc+5V+Solid+State+Relay&oq=1+Channel+dc+5V+Solid+State+Relay&aqs=chrome..69i57j69i64j69i60.341j0j9&sourceid=chrome&es_sm=91&ie=UTF-8#q=1+Channel+dc+5V+Solid+State+Relay&tbm=shop)
 * **Batteries** - 3 x 3S(4v) LiPo cells
   * [Zippy 4Ah](http://www.hobbyking.com/hobbyking/store/__72362__ZIPPY_Compact_4000mAh_3s_40c_Lipo_Pack_US_Warehouse_.html)
   * [Multistar 5.2Ah](http://www.hobbyking.com/hobbyking/store/uh_viewItem_B.asp?idProduct=64433)
@@ -48,7 +32,7 @@ Finding the parts is at least 1/3 of the battle...
 * **Charger** - depending on parallel/series choice.
   * [36v lipo charger search](https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#tbm=shop&q=charger+36V+lipo)
   * [3S lipo charger search](https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=3S+lipo+charger&tbm=shop)
-* **Voltage step-down** - just one power source.
+* **Voltage step-down** - just one 36v power source.
   * [DC-DC 12V-48V to 5V 1A/5W](http://www.amazon.com/Puuli-Converter-Voltage-Regulator-Waterproof/dp/B0185ES22A/ref=wl_mb_wl_huc_clickstream_2_dp)
   * [USB output](http://www.amazon.com/Converter-Volatge-Regulator-Transformer-Displayer/dp/B016XI9CZQ/ref=sr_1_1)
 * **Skateboard** - room for style, get grip tape.
@@ -60,8 +44,25 @@ Finding the parts is at least 1/3 of the battle...
   * [White LED ring](http://www.amazon.com/Langir-1no1nc-Latching-Illuminated-Button/dp/B00Y9IZS9W/ref=sr_1_4?s=industrial&ie=UTF8&qid=1452762705&sr=1-4&keywords=Latching+Button+Switch+36V+waterproof+-momentary) note: low power need
   * [Plastic push](http://www.amazon.com/Locking-Waterproof-Plastic-Pushbutton-Switch/dp/B00VFY5BV8/ref=sr_1_2?s=industrial&ie=UTF8&qid=1452762705&sr=1-2&keywords=Latching+Button+Switch+36V+waterproof+-momentary)
 
+### Electronics
+* **Micro-controller** - pick your favorite tiny Arduino.
+  * [Beetle](http://www.dfrobot.com/index.php?route=product/product&product_id=1075#.Vm41SWSDFBc)
+  * [Trinket](https://www.adafruit.com/product/1501) - only 5.2K RAM, too small for current program
+  * [Arduino Pro Mini](https://www.sparkfun.com/products/11113) - [more info](https://www.arduino.cc/en/Main/ArduinoBoardProMini)
+  * [Arduino Pro](https://www.sparkfun.com/products/10915)
+* **Accelerometer** - triple axis, I2C/SPI ADXL345.
+  * [dfRobot](http://www.dfrobot.com/index.php?route=product/product&filter_name=SEN0032&product_id=383#.Vm400WSDFBc)
+  * [Adafruit](https://www.adafruit.com/products/1231)
+* **Digital to Analog** I2C, MCP4725 (PWM makes throttle jumpy).
+  * [Adafruit](https://www.adafruit.com/products/935)
+  * [SparkFun](https://www.sparkfun.com/products/12918)
+  * [hookup diagram](http://www.drotek.fr/photos/drotek%20-%20MPU6050-%20arduino%20I2C.jpg)
+* **Relay** - small switch, for reverse.
+  * [Tutorial](https://developer.mbed.org/users/4180_1/notebook/ssr-breakout-boards/)
+  * [1 channel 5V solid state relay search](https://www.google.com/search?q=1+Channel+dc+5V+Solid+State+Relay&oq=1+Channel+dc+5V+Solid+State+Relay&aqs=chrome..69i57j69i64j69i60.341j0j9&sourceid=chrome&es_sm=91&ie=UTF-8#q=1+Channel+dc+5V+Solid+State+Relay&tbm=shop)
+
 ### Decoration
-* [Waterproof 12v RGB LED strip]
+* [Waterproof 12v RGB LED strip](http://www.amazon.com/gp/product/B00MGMUG72?psc=1&redirect=true&ref_=oh_aui_detailpage_o00_s00)
 * [N-channel MOSFETs](http://www.amazon.com/gp/product/B01278UY9O?psc=1&redirect=true&ref_=oh_aui_detailpage_o01_s00) and resisters for LEDs
 * [36v to 12v step-down](https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=36+to+12V+Buck+Step+Down+Power+Supply+Voltage+Regulators&tbm=shop)
 
