@@ -3,11 +3,14 @@ This is an effort to make an open-source, DIY, one-wheel, self-balancing, electr
 Still a few [issues](https://github.com/doublejosh/emmett/issues) to solve.
 
 ## [[Adjustment variables]]
+Tweak as you learn or improve the defaults.
 ## [[Components]]
+
 ## [[Build steps]]
+Finding the parts is at least 1/3 of the battle.
 
 ### Prior Inspiration
-Folks have been creating one-wheeled skateboard for a while. Here's some inspiration...
+Folks have been creating one-wheeled skateboards for a while. Here's some inspiration...
 
 * http://www.robosys.co.uk
 * https://www.youtube.com/watch?v=HGbbag9dklU
