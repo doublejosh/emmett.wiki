@@ -59,3 +59,8 @@ Finding the parts is at least 1/3 of the battle...
   * [LED ring - red/green/blue/yellow/white](http://www.amazon.com/gp/product/B011ZO1JN6?psc=1&redirect=true&ref_=ox_sc_act_title_3&smid=A7LLRK3RFF6PD) note: low power need
   * [White LED ring](http://www.amazon.com/Langir-1no1nc-Latching-Illuminated-Button/dp/B00Y9IZS9W/ref=sr_1_4?s=industrial&ie=UTF8&qid=1452762705&sr=1-4&keywords=Latching+Button+Switch+36V+waterproof+-momentary) note: low power need
   * [Plastic push](http://www.amazon.com/Locking-Waterproof-Plastic-Pushbutton-Switch/dp/B00VFY5BV8/ref=sr_1_2?s=industrial&ie=UTF8&qid=1452762705&sr=1-2&keywords=Latching+Button+Switch+36V+waterproof+-momentary)
+
+### Bonus
+* Voltage meter
+  * [percentage, hours, round](http://www.amazon.com/gp/product/B001E3N6A8?keywords=Voltmeter%20LED%2036v&qid=1453598519&ref_=sr_1_72&sr=8-72)
+  * [percentage, round](http://www.amazon.com/gp/product/B00NTT0716?keywords=Voltmeter%20LED%2036v&qid=1453598475&ref_=sr_1_28&sr=8-28)
