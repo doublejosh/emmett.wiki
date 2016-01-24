@@ -1,6 +1,6 @@
-This is an open-source effort to make a diy one-wheel, motion control, self-balancing, electric skateboard possible for myself and others.  Please help if you've always wanted a hoverboard and want even more to build your own.
+This is an effort to make an open-source, DIY, one-wheel, self-balancing, electric skateboard possible for myself and others.  Please help if you've always wanted a hoverboard and building your own sounds like fun.
 
-Still problems to solve: https://github.com/doublejosh/emmett/issues
+Still a few problems to solve: https://github.com/doublejosh/emmett/issues
 
 ## [[Adjustment variables]]
 ## [[Components]]
