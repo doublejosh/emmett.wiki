@@ -25,7 +25,7 @@ Hill Valley wasn't built in a day.
 -----
 
 ## Still todo
-1. Mount ADXL345 on board.
+1. Re-mount ADXL345 on board.
 1. Spin motor on new controller. Probably an e-lock.
 1. BMS wiring.
 1. Shorten motor power cord.
