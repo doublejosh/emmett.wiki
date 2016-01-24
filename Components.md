@@ -1,6 +1,6 @@
 Finding the parts is at least 1/3 of the battle. **Approx price:** $400
 
-### Motor and Power
+### Motor / Power / Body
 * **Hub controller** - buy one with the motor.
   * Best results when bought with motor for wiring match.
   * Be SURE to get reverse capable!
