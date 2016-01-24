@@ -41,6 +41,6 @@
 1. Wire [36v to 12v step-down](https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=36+to+12V+Buck+Step+Down+Power+Supply+Voltage+Regulators&tbm=shop).
 
 ### Bonus
-1. Drill/mount power adjust switch hole.
-1. Wire power adjust switch, [3-position waterproof wwitch](http://www.amazon.com/gp/product/B00XBFWDV0?psc=1&redirect=true&ref_=oh_aui_detailpage_o03_s00), to 3-pin motor adjust.
+1. Drill/wire/mount power adjust switch.
+1. Drill/wire/mount power adjustment switch.
 1. Drill/wire/mount voltage power meter.
