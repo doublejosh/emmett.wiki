@@ -1,4 +1,4 @@
-Hill valley wasn't built in a day.
+Hill Valley wasn't built in a day.
 
 #### Fabrication
 1. Cut two box tube sections.
