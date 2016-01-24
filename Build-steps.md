@@ -43,3 +43,4 @@
 ### Bonus
 1. Drill/mount power adjust switch hole.
 1. Wire power adjust switch, [3-position waterproof wwitch](http://www.amazon.com/gp/product/B00XBFWDV0?psc=1&redirect=true&ref_=oh_aui_detailpage_o03_s00), to 3-pin motor adjust.
+1. Drill/wire/mount voltage power meter.
