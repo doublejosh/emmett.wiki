@@ -61,9 +61,9 @@ Finding the parts is at least 1/3 of the battle...
   * [Plastic push](http://www.amazon.com/Locking-Waterproof-Plastic-Pushbutton-Switch/dp/B00VFY5BV8/ref=sr_1_2?s=industrial&ie=UTF8&qid=1452762705&sr=1-2&keywords=Latching+Button+Switch+36V+waterproof+-momentary)
 
 ### Decoration
-1. [Waterproof 12v RGB LED strip]
-1. [N-channel MOSFETs](http://www.amazon.com/gp/product/B01278UY9O?psc=1&redirect=true&ref_=oh_aui_detailpage_o01_s00) and resisters for LEDs
-1. [36v to 12v step-down](https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=36+to+12V+Buck+Step+Down+Power+Supply+Voltage+Regulators&tbm=shop)
+* [Waterproof 12v RGB LED strip]
+* [N-channel MOSFETs](http://www.amazon.com/gp/product/B01278UY9O?psc=1&redirect=true&ref_=oh_aui_detailpage_o01_s00) and resisters for LEDs
+* [36v to 12v step-down](https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=36+to+12V+Buck+Step+Down+Power+Supply+Voltage+Regulators&tbm=shop)
 
 ### Bonus
 * [3-position power adjustment waterproof switch](http://www.amazon.com/gp/product/B00XBFWDV0?psc=1&redirect=true&ref_=oh_aui_detailpage_o03_s00)
