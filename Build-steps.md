@@ -42,5 +42,4 @@
 
 ### Bonus
 1. Drill/wire/mount power adjust switch.
-1. Drill/wire/mount power adjustment switch.
 1. Drill/wire/mount voltage power meter.
