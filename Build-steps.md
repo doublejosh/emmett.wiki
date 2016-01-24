@@ -1,8 +1,8 @@
 Hill Valley wasn't built in a day.
 
 #### Fabrication
-1. Cut two box tube sections.
-1. Cut to length and drill bolt holes in side rails.
+1. Cut two rectangular tube sections. width: 5-7", height: 2", length: ~10" (tire to deck curve).
+1. Cut side rails to length and drill bolt holes. length: ~22"
 1. Drill axle hole in side rail. Lock washer recommended.
 1. Assemble tubes, rail and motor. Spacers may be necessary for motor/tube width.
 1. Measure and cut deck hole for motor. Balance over centering.
