@@ -70,4 +70,4 @@ Finding the parts is at least 1/3 of the battle. **Approx price:** $400
 * [3-position power adjustment waterproof switch](http://www.amazon.com/gp/product/B00XBFWDV0?psc=1&redirect=true&ref_=oh_aui_detailpage_o03_s00)
 * Voltage meter
   * [percentage, hours, round](http://www.amazon.com/gp/product/B001E3N6A8?keywords=Voltmeter%20LED%2036v&qid=1453598519&ref_=sr_1_72&sr=8-72)
-  * [percentage, round](http://www.amazon.com/gp/product/B00NTT0716?keywords=Voltmeter%20LED%2036v&qid=1453598475&ref_=sr_1_28&sr=8-28)
+  * [percentage, round](http://www.amazon.com/gp/product/B00NTT0716?keywords=Voltmeter%20LED%2036v&qid=1453598475&ref_=sr_1_28&sr=8-28), (another)[http://www.ebay.com/itm/12-24-36-48-72V-Volt-Car-Battery-Charge-Status-Meter-Indicator-Gauge-LED-HQ-4NB3-/281791235602?hash=item419c110612:g:ZV8AAOSwDNdV6XaY]
