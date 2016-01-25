@@ -9,7 +9,9 @@ Full parts list with links or search queries.
 ## [[Build steps]]
 Only with a list will this happen.
 
-### Prior Inspiration
+-----
+
+## Prior Inspiration
 Folks have been creating one-wheeled skateboards for a while. Here's some inspiration...
 
 * http://www.robosys.co.uk
