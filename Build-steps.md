@@ -6,6 +6,7 @@ Hill Valley wasn't built in a day.
 1. Drill axle hole in side rail. Lock washer recommended.
 1. Assemble tubes, rail and motor. Spacers may be necessary for motor/tube width.
 1. Measure and cut deck hole for motor. Balance over centering.
+  * <img src="http://56.media.tumblr.com/75e6b855220688c068df94ae68a819fe/tumblr_o0ar74WFkw1v3scgqo2_1280.jpg" width="300">
 1. Drill/tap deck mount holes into tube.
 1. Drill deck holes and mount.
 1. Drill/mount charge input hole.
