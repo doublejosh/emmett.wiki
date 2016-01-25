@@ -5,12 +5,13 @@ Hill Valley wasn't built in a day.
 1. Cut side rails to length and drill bolt holes. length: ~22"
 1. Drill axle hole in side rail. Lock washer recommended.
 1. Assemble tubes, rail and motor. Spacers may be necessary for motor/tube width.
+  * <a href="http://56.media.tumblr.com/fa29cc38847f8285b651b9fed7216bce/tumblr_o0ar74WFkw1v3scgqo1_1280.jpg" target="blank"><img src="http://56.media.tumblr.com/fa29cc38847f8285b651b9fed7216bce/tumblr_o0ar74WFkw1v3scgqo1_1280.jpg" width="350" valign="middle"></a>
 1. Measure and cut deck hole for motor. Balance over centering.
-  * <img src="http://56.media.tumblr.com/75e6b855220688c068df94ae68a819fe/tumblr_o0ar74WFkw1v3scgqo2_1280.jpg" width="300" valign="middle">
+  * <a href="http://56.media.tumblr.com/75e6b855220688c068df94ae68a819fe/tumblr_o0ar74WFkw1v3scgqo2_1280.jpg" target="blank"><img src="http://56.media.tumblr.com/75e6b855220688c068df94ae68a819fe/tumblr_o0ar74WFkw1v3scgqo2_1280.jpg" width="350" valign="middle"></a>
 1. Drill/tap deck mount holes into tube.
 1. Drill deck holes and mount.
 1. Drill/mount charge input hole.
-1. Wire charger input to BMS card (series charging only).
+1. Wire charging input to BMS card (series charging only).
 
 ### Electronics
 1. Solder/wire Arduino on proto-board.
