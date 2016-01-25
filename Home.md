@@ -5,9 +5,9 @@ Still a few [issues](https://github.com/doublejosh/emmett/issues) to solve.
 ## [[Adjustment variables]]
 Tweak as you learn or improve the defaults.
 ## [[Components]]
-
+Full parts list with links or search queries.
 ## [[Build steps]]
-Finding the parts is at least 1/3 of the battle.
+Only with a list will this happen.
 
 ### Prior Inspiration
 Folks have been creating one-wheeled skateboards for a while. Here's some inspiration...
