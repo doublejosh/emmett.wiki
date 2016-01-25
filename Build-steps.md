@@ -27,8 +27,9 @@ Hill Valley wasn't built in a day.
 -----
 
 ## Still todo
+1. Replace Arduino pro mini.
 1. Re-mount ADXL345 on board.
-1. Spin motor on new controller. Probably an e-lock.
+1. Spin motor on new controller. (Self-left)
 1. BMS wiring.
 1. Shorten motor power cord.
 1. Wire 3-position power-select to switch.
