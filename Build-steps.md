@@ -34,8 +34,7 @@ Hill Valley wasn't built in a day.
 1. Shorten motor power cord.
 1. Wire 3-position power-select to switch.
 1. Drill/mount power switch hole.
-1. Create surface shape.
-1. Cut surface cover.
+1. Trace/cut surface metal shape.
 1. Cut grip tape.
 1. Mount grip tape.
 
