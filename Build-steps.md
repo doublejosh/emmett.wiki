@@ -49,5 +49,5 @@ Hill Valley wasn't built in a day.
 ## Trouble Shooting
 * Always use a multi-meter to confirm no shorts between VCC and ground anywhere.
 * Confirm the micro-controller pin you intend is connected to the sensor pin intended.
-* Sanity test you motor by connecting the two "self-learn" wires, motor will spin if power is connected right.
+* Sanity test your motor by connecting the two "self-learn" wires, motor will spin if connected correctly; wires include: power, e-lock, and hall sensors.
 * Each manufacturer's controller will respond to a different voltage range, adjust.
