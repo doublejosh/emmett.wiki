@@ -21,7 +21,6 @@ Hill Valley wasn't built in a day.
 1. Upload Arduino firmware via USB. First test +/- pins to avoid shorting components.
 1. Wire 36v to 12v power adapter and split from main motor power.
 1. Connect motor: 3 phase wires, 5 hall sensor wires, 2 throttle wires, reverse relay.
-  * Sanity test by connecting the two "self-learn" wires, motor will spin if power is connected right.
 1. Wire batteries to BMS card (series charging).
 1. Wire BMS to charger, and motor/arduino (series charging).
 
@@ -46,3 +45,8 @@ Hill Valley wasn't built in a day.
 ### Bonus
 1. Drill/wire/mount power adjust switch.
 1. Drill/wire/mount voltage power meter.
+
+## Trouble Shooting
+* Always use a multi-meter to confirm no shorts between VCC and ground anywhere.  Confirm the micro-controller pin you intend is connected to the sensor pin intended.
+* Sanity test you motor by connecting the two "self-learn" wires, motor will spin if power is connected right.
+* Each manufacturer's controller will respond to a different voltage range, adjust.
