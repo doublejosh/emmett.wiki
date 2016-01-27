@@ -47,6 +47,7 @@ Hill Valley wasn't built in a day.
 1. Drill/wire/mount voltage power meter.
 
 ## Trouble Shooting
-* Always use a multi-meter to confirm no shorts between VCC and ground anywhere.  Confirm the micro-controller pin you intend is connected to the sensor pin intended.
+* Always use a multi-meter to confirm no shorts between VCC and ground anywhere.
+* Confirm the micro-controller pin you intend is connected to the sensor pin intended.
 * Sanity test you motor by connecting the two "self-learn" wires, motor will spin if power is connected right.
 * Each manufacturer's controller will respond to a different voltage range, adjust.
