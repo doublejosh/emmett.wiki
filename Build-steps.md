@@ -19,6 +19,7 @@ Hill Valley wasn't built in a day.
 1. Solder/wire DAC on proto-board.
 1. Solder/wire relay on proto-board.
 1. Upload Arduino firmware via USB. First test +/- pins to avoid shorting components.
+  * [How to Install FTDI Drivers](https://learn.sparkfun.com/tutorials/how-to-install-ftdi-drivers) - required for USB upload
 1. Wire 36v to 12v power adapter and split from main motor power.
 1. Connect motor: 3 phase wires, 5 hall sensor wires, 2 throttle wires, reverse relay.
 1. Wire batteries to BMS card (series charging).
