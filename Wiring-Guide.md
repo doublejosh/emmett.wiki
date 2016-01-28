@@ -16,6 +16,8 @@ Charts to come.
 * DAC: GND to Throttle: GND
 * DAC: OUT to Throttle: Signal (third wire)
 
+---
+
 * Controller: Phase - Blue (large) to Motor: Phase - Blue (large)
 * Controller: Phase - Green (large) to Motor: Phase - Green (large)
 * Controller: Phase - Yellow (large) to Motor: Phase - Yellow (large)
@@ -26,6 +28,8 @@ Charts to come.
 * Controller: Hall - Black (tiny) to Motor: Hall - Black (tiny)
 * Controller: Throttle Signal - Yellow/White to DAC: OUT
 * Controller: Throttle GND - Black to DAC: GND
+
+---
 
 * Battery: 36v+ to Controller: Power - Red (large)
 * Battery: GND to BMS: B-
