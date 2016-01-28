@@ -50,7 +50,7 @@ Finding the parts is at least 1/3 of the battle. **Approx price:** $400
   * [Trinket](https://www.adafruit.com/product/1501) - only 5.2K RAM, too small for current program
   * [Arduino Pro Mini](https://www.sparkfun.com/products/11113) - [more info](https://www.arduino.cc/en/Main/ArduinoBoardProMini)
   * [Arduino Pro](https://www.sparkfun.com/products/10915)
-* USB Communication
+* **USB Communication**
  * [FTDI Breakout 5V](https://www.google.com/webhp?ion=1&espv=2&ie=UTF-8#q=FTDI+Breakout+5V&tbm=shop) - upload firmware
 * **Accelerometer** - triple axis, I2C/SPI ADXL345.
   * [dfRobot](http://www.dfrobot.com/index.php?route=product/product&filter_name=SEN0032&product_id=383#.Vm400WSDFBc)
