@@ -24,6 +24,8 @@ Hill Valley wasn't built in a day.
 1. Wire batteries to BMS card (series charging).
 1. Wire BMS to charger, and motor/arduino (series charging).
 
+#### [[Wiring Guide]]
+
 -----
 
 ## Still todo
