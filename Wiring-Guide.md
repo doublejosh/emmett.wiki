@@ -30,6 +30,8 @@ Charts to come.
 
 ---
 
+@todo
+
 * Battery: 36v+ to Controller: Power - Red (large)
 * Battery: GND to BMS: B-
 * BMS: P- to Controller: Power - Black (large)
