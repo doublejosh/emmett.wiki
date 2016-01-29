@@ -14,7 +14,8 @@ Charts to come.
 * ADXL345: SDA to DAC: SDA
 * ADXL345: SCL to DAC: SCL
 * DAC: GND to Throttle: GND
-* DAC: OUT to Throttle: Signal (third wire)
+* DAC: OUT to Controller throttle: Signal wire - Yellow/White
+* DAC: GND to Controller throttle: GND - Black
 
 ---
 
@@ -26,8 +27,6 @@ Charts to come.
 * Controller: Hall - Yellow (tiny) to Motor: Hall - Yellow (tiny)
 * Controller: Hall - Red (tiny) to Motor: Hall - Red (tiny)
 * Controller: Hall - Black (tiny) to Motor: Hall - Black (tiny)
-* Controller: Throttle Signal - Yellow/White to DAC: OUT
-* Controller: Throttle GND - Black to DAC: GND
 
 ---
 
