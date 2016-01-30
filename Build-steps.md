@@ -14,6 +14,7 @@ Hill Valley wasn't built in a day.
 1. Wire charging input to BMS card (series charging only).
 
 ### Electronics
+[[Wiring Guide]]
 1. Solder/wire Arduino on proto-board.
 1. Solder/wire ADXL345 on proto-board.
 1. Solder/wire DAC on proto-board.
