@@ -18,7 +18,7 @@ Finding the parts is at least 1/3 of the battle. **Approx price:** $400
   * [Zippy 4Ah](http://www.hobbyking.com/hobbyking/store/__72362__ZIPPY_Compact_4000mAh_3s_40c_Lipo_Pack_US_Warehouse_.html)
   * [Multistar 5.2Ah](http://www.hobbyking.com/hobbyking/store/uh_viewItem_B.asp?idProduct=64433)
 * **Series connector** - make setup easy.
-  * [XT90 10AWG](https://www.hobbyking.com/hobbyking/store/uh_viewItem.asp?idProduct=51099)
+  * [XT60 harness](http://www.hobbyking.com/hobbyking/store/__36974__XT60_Harness_for_2_Packs_in_Series_1pc_US_Warehouse_.html)
 * **Series charging** - fast, on-board, be careful. (recommended)
   * [Tutorial](http://neptronix.org/posts/lipotutorial.html)
   * [9S BMS card](http://www.ebay.com/itm/like/221809130907?ul_noapp=true&chn=ps&lpid=82)
