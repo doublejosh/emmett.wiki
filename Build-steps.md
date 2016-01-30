@@ -1,17 +1,21 @@
 Hill Valley wasn't built in a day.
 
 #### Fabrication
-1. Cut two rectangular tube sections. width: 5-7", height: 2", length: ~8" (tire to deck curve).
-1. Cut side rails to length and drill bolt holes. length: ~20"
-1. Drill axle hole in side rail. Lock washer recommended.
-1. Assemble tubes, rail and motor. Spacers may be necessary for motor/tube width.
+1. **Frame and housing**
+  * Cut two rectangular tube sections. Tube-- width: 5-7", height: 2", think: 0.125". Cuts-- length: ~8" (tire to deck curve).
+  * Cut side rails to length and drill bolt holes. length: ~20"
+  * Drill axle hole in side rail. Lock washer recommended.
+  * Assemble tubes, rail and bolt motor. Spacers may be necessary for motor axle vs tube width.
   * <a href="http://56.media.tumblr.com/fa29cc38847f8285b651b9fed7216bce/tumblr_o0ar74WFkw1v3scgqo1_1280.jpg" target="blank"><img src="http://56.media.tumblr.com/fa29cc38847f8285b651b9fed7216bce/tumblr_o0ar74WFkw1v3scgqo1_1280.jpg" width="350" valign="middle"></a>
-1. Measure and cut deck hole for motor. Balance over centering.
+1. **Board desk**
+  * Measure and cut deck hole for motor. Drill 4 holes and use jigsaw. Chose balance over centering, motor likely has lop-sided weight.
   * <a href="http://56.media.tumblr.com/75e6b855220688c068df94ae68a819fe/tumblr_o0ar74WFkw1v3scgqo2_1280.jpg" target="blank"><img src="http://56.media.tumblr.com/75e6b855220688c068df94ae68a819fe/tumblr_o0ar74WFkw1v3scgqo2_1280.jpg" width="350" valign="middle"></a>
-1. Drill/tap deck mount holes into tube.
-1. Drill deck holes and mount.
-1. Drill/mount charge input hole.
-1. Wire charging input to BMS card (series charging only).
+  * Drill deck mount holes down through board into tube. Tap holes to avoid bolt nuts on the inside of tube. Cut bolts to length.
+1. **Mount electronics**
+  * Drill hole for power button and mount.
+  * On-board series charging--
+    * Drill charger input hole and mount XLR or other heavy duty 2-3 pin input.
+    * Wire charging input to BMS card (series charging only).
 
 ### Electronics
 **[[Wiring Guide]]**
