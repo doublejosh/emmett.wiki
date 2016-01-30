@@ -38,7 +38,7 @@ Finding the parts is at least 1/3 of the battle. **Approx price:** $400
   * [Angle Aluminum](http://www.onlinemetals.com/merchant.cfm?id=63&step=2&top_cat=60)
   * [Rectangular tube](https://www.onlinemetals.com/merchant.cfm?id=1269&step=2&top_cat=60)
 * **Latching Button 36v** - time for style
-  * [LED ring - red/green/blue/yellow/white](http://www.amazon.com/gp/product/B011ZO1JN6?psc=1&redirect=true&ref_=ox_sc_act_title_3&smid=A7LLRK3RFF6PD) note: low power need
+  * [LED ring](http://www.amazon.com/gp/product/B019WRH3OC?psc=1&redirect=true&ref_=oh_aui_detailpage_o01_s00) note: low power need
   * [White LED ring](http://www.amazon.com/Langir-1no1nc-Latching-Illuminated-Button/dp/B00Y9IZS9W/ref=sr_1_4?s=industrial&ie=UTF8&qid=1452762705&sr=1-4&keywords=Latching+Button+Switch+36V+waterproof+-momentary) note: low power need
   * [Plastic push](http://www.amazon.com/Locking-Waterproof-Plastic-Pushbutton-Switch/dp/B00VFY5BV8/ref=sr_1_2?s=industrial&ie=UTF8&qid=1452762705&sr=1-2&keywords=Latching+Button+Switch+36V+waterproof+-momentary)
 
