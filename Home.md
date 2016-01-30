@@ -40,6 +40,7 @@ Please share your favorite components!
 
 -----
 
-#### [Hackaday.io](https://hackaday.io/project/9388-openemmet)
-#### [Hackster.io](https://www.hackster.io/doublejosh/openemmett-67af2c)
-
+Project profile...
+### [Hackaday.io](https://hackaday.io/project/9388-openemmet)
+### [Hackster.io](https://www.hackster.io/doublejosh/openemmett-67af2c)
+### [Tumblr](http://openemmett.tumblr.com)
