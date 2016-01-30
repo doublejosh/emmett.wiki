@@ -38,7 +38,8 @@ Hill Valley wasn't built in a day.
 1. Trace/cut surface metal shape.
 1. Cut grip tape.
 1. Mount grip tape.
-1. Cut ends off 
+1. Cut ends off rectangular tubes.
+1. Cut/mill/drill/mount end caps.
 
 ### Decoration
 1. Wire/mount LED strips.
