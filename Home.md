@@ -37,3 +37,9 @@ Or you could buy one...
 -----
 
 Please share your favorite components!
+
+-----
+
+#### [Hackaday.io](https://hackaday.io/project/9388-openemmet)
+#### [Hackster.io](https://www.hackster.io/doublejosh/openemmett-67af2c)
+
