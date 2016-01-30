@@ -16,18 +16,28 @@ Hill Valley wasn't built in a day.
 ### Electronics
 **[[Wiring Guide]]**
 
-1. Solder/wire Arduino on proto-board.
-1. Solder/wire ADXL345 on proto-board.
-1. Solder/wire DAC on proto-board.
-1. Solder/wire relay on proto-board.
-1. Upload Arduino firmware via USB. First test +/- pins to avoid shorting components.
-1. Wire 36v to 12v power adapter and split from main motor power.
+1. **Wire controller and sensors.**
+  * Solder/wire Arduino on proto-board.
+  * Solder/wire ADXL345 on proto-board.
+  * Solder/wire DAC on proto-board.
+  * Solder/wire relay on proto-board.
+  * Test all +/- pins to avoid shorting components.
+1. **Upload code.**
+  * Upload Arduino firmware via USB.
+  * Test wiring by opening the serial monitor to view debug data output.
 1. **Connect motor.**
   * After connecting only power, phase and hall sensor wires-- connect the two self-learn wires together.  This will spin the motor for a sanity check.  [read more on self-learn](http://www.etotheipiplusone.net/?p=2373)
   * Next move on to the throttle and reverse wires.
   * As a bonus you can also use a three-position switch to take advantage of the controller's power-level adjust.
-1. Wire batteries to BMS card (series charging).
-1. Wire BMS to charger, and motor/arduino (series charging).
+  * Test motor spinning with debug data running.
+1. **Onboard power**
+  * Split battery power and wire up 36v to 12v power adapter.
+  * Wire to Arduino.
+  * Disable debug and re-upload code.
+  * Test controlling motor without USB.
+1. **Allow charging**
+  * Wire batteries to BMS card (series charging).
+  * Wire BMS to charger, and motor/arduino (series charging).
 
 -----
 
