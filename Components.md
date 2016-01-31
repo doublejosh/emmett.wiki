@@ -54,7 +54,6 @@ Finding the parts is at least 1/3 of the battle. **Approx price:** $400
   * [dfRobot](http://www.dfrobot.com/index.php?route=product/product&filter_name=SEN0032&product_id=383#.Vm400WSDFBc)
   * [Adafruit](https://www.adafruit.com/products/1231)
 * **Digital to Analog** I2C, MCP4725 (PWM makes throttle jumpy).
-  * Be careful, shorting out the DAC will burn it up.
   * [Adafruit](https://www.adafruit.com/products/935)
   * [SparkFun](https://www.sparkfun.com/products/12918)
   * [hookup diagram](http://www.drotek.fr/photos/drotek%20-%20MPU6050-%20arduino%20I2C.jpg)
