@@ -6,7 +6,7 @@ Charts to come.
 * Arduino: A5 to ADXL345: SCL
 * Arduino: VCC to ADXL345: VCC
 * Arduino: GND to ADXL345: GND
-* Arduino: VCC to DAC: VCC (via reverse protection diode)
+* Arduino: VCC to DAC: VCC
 * Arduino: GND to DAC: GND
 * Arduino: 6 to Relay: CH1
 * Arduino: GND to Relay: DC+
