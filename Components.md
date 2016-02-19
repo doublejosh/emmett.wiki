@@ -21,6 +21,7 @@ Limited space means grouping several LiPo (lithium polymer) batteries; 3 x 3S (t
   * [Multistar 5.2Ah](http://www.hobbyking.com/hobbyking/store/uh_viewItem_B.asp?idProduct=64433)
 
 **Series connector**
+
 Simplify with these adapters (optional, just solder).
   * [XT60 harness](http://www.hobbyking.com/hobbyking/store/__36974__XT60_Harness_for_2_Packs_in_Series_1pc_US_Warehouse_.html)
 
@@ -57,27 +58,39 @@ easiest option is one rectangular tube; minimum 2"x5" 1/8" thickness. Alternatel
   * [Angle Aluminum](http://www.onlinemetals.com/merchant.cfm?id=63&step=2&top_cat=60)
   * [Rectangular tube](https://www.onlinemetals.com/merchant.cfm?id=1269&step=2&top_cat=60)
 
-* **Latching Button 36v** - time for style
+#### Latching Button
+Of course you need an on/off button, time for style (like an LED ring), must be rated for 36v.
   * [LED ring](http://www.amazon.com/gp/product/B019WRH3OC?psc=1&redirect=true&ref_=oh_aui_detailpage_o01_s00) note: low power need
   * [White LED ring](http://www.amazon.com/Langir-1no1nc-Latching-Illuminated-Button/dp/B00Y9IZS9W/ref=sr_1_4?s=industrial&ie=UTF8&qid=1452762705&sr=1-4&keywords=Latching+Button+Switch+36V+waterproof+-momentary) note: low power need
   * [Plastic push](http://www.amazon.com/Locking-Waterproof-Plastic-Pushbutton-Switch/dp/B00VFY5BV8/ref=sr_1_2?s=industrial&ie=UTF8&qid=1452762705&sr=1-2&keywords=Latching+Button+Switch+36V+waterproof+-momentary)
 
-### Electronics
-* **Micro-controller** - pick your favorite tiny Arduino.
+## Electronics
+
+#### Micro-controller
+Pick your favorite tiny Arduino.
   * [Beetle](http://www.dfrobot.com/index.php?route=product/product&product_id=1075#.Vm41SWSDFBc)
   * [Trinket](https://www.adafruit.com/product/1501) - only 5.2K RAM, too small for current program
   * [Arduino Pro Mini](https://www.sparkfun.com/products/11113) - [more info](https://www.arduino.cc/en/Main/ArduinoBoardProMini)
   * [Arduino Pro](https://www.sparkfun.com/products/10915)
-* **USB Communication**
+
+**USB Communication**
+Mini Arduinos often only have pins and require a breakout to connect to a laptop via USB.
+
  * [FTDI Breakout 5V](https://www.google.com/webhp?ion=1&espv=2&ie=UTF-8#q=FTDI+Breakout+5V&tbm=shop) - upload firmware
-* **Accelerometer** - triple axis, I2C/SPI ADXL345.
+
+#### Accelerometer
+Accomplish sensing tilt angles with just one triple axis ADXL345 accelerometer. These speak both SPI and i2c.
   * [dfRobot](http://www.dfrobot.com/index.php?route=product/product&filter_name=SEN0032&product_id=383#.Vm400WSDFBc)
   * [Adafruit](https://www.adafruit.com/products/1231)
-* **Digital to Analog** I2C, MCP4725 (PWM makes throttle jumpy).
+
+#### Digital to Analog
+Controlling the throttle purely via PWM can produce jumpy results, which can be smoothed with a MCP4725 DAC (digital to analog converter. This sensor speaks i2c.
   * [Adafruit](https://www.adafruit.com/products/935)
   * [SparkFun](https://www.sparkfun.com/products/12918)
   * [hookup diagram](http://www.drotek.fr/photos/drotek%20-%20MPU6050-%20arduino%20I2C.jpg)
-* **Relay** - small switch, for reverse.
+
+#### Relay -- IN PROGRESS
+Switch for reverse.
   * [Tutorial](https://developer.mbed.org/users/4180_1/notebook/ssr-breakout-boards/)
   * [1 channel 5V solid state relay search](https://www.google.com/search?q=1+Channel+dc+5V+Solid+State+Relay&oq=1+Channel+dc+5V+Solid+State+Relay&aqs=chrome..69i57j69i64j69i60.341j0j9&sourceid=chrome&es_sm=91&ie=UTF-8#q=1+Channel+dc+5V+Solid+State+Relay&tbm=shop)
 
