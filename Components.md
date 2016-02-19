@@ -47,6 +47,7 @@ You'll need either: 36v charger for series with BMS, or one capable of doing 3S 
   * [3S lipo charger search](https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=3S+lipo+charger&tbm=shop)
 
 **Voltage step-down/regulator**
+
 Optionally, you can use a voltage step-down to power the electronics... or you just use an extra 5v out from the motor controller (recommended). The step-down will also need a diode to protect against surge backs.
   * ~~[DC-DC 12V-48V to 5V 1A/5W](http://www.amazon.com/Puuli-Converter-Voltage-Regulator-Waterproof/dp/B0185ES22A/ref=wl_mb_wl_huc_clickstream_2_dp)~~ use an extra 5v +/- from controller
   * [Buck Converter 8-45V to 5V 3A](http://www.amazon.com/gp/product/B01239CWII?psc=1&redirect=true&ref_=oh_aui_detailpage_o09_s00)
@@ -97,12 +98,12 @@ Switch for reverse.
   * [Tutorial](https://developer.mbed.org/users/4180_1/notebook/ssr-breakout-boards/)
   * [1 channel 5V solid state relay search](https://www.google.com/search?q=1+Channel+dc+5V+Solid+State+Relay&oq=1+Channel+dc+5V+Solid+State+Relay&aqs=chrome..69i57j69i64j69i60.341j0j9&sourceid=chrome&es_sm=91&ie=UTF-8#q=1+Channel+dc+5V+Solid+State+Relay&tbm=shop)
 
-### Decoration
+## Decoration
 * [Waterproof 12v RGB LED strip](http://www.amazon.com/gp/product/B00MGMUG72?psc=1&redirect=true&ref_=oh_aui_detailpage_o00_s00)
 * [N-channel MOSFETs](http://www.amazon.com/gp/product/B01278UY9O?psc=1&redirect=true&ref_=oh_aui_detailpage_o01_s00) and resisters for LEDs
 * [36v to 12v step-down](https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=36+to+12V+Buck+Step+Down+Power+Supply+Voltage+Regulators&tbm=shop)
 
-### Bonus
+## Bonus
 * [3-position power adjustment waterproof switch](http://www.amazon.com/gp/product/B00XBFWDV0?psc=1&redirect=true&ref_=oh_aui_detailpage_o03_s00)
 * Voltage meter
   * [percentage, hours, round](http://www.amazon.com/gp/product/B001E3N6A8?keywords=Voltmeter%20LED%2036v&qid=1453598519&ref_=sr_1_72&sr=8-72)
