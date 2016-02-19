@@ -8,9 +8,8 @@ Finding the parts is at least 1/3 of the battle. **Approx price:** $400
   * [alibaba search](http://www.alibaba.com/trade/search?fsb=y&IndexArea=product_en&CatId=&SearchText=36v+brushless+controller+reverse)
   * [eBay search](http://www.ebay.com/sch/i.html?_from=R40&_trksid=p2050601.m570.l1313.TR0.TRC0.H0.X36v+brushless+controller+reverse.TRS0&_nkw=36v+brushless+controller+reverse&_sacat=0)
 * **Hub motor wheel** - 300-500 watts, 36/48v, gearless, 6-9" hub size.
-  * [Lunyee 9"](http://www.lunyee.com/News_Show.php?theId=201) - beast
-  * [Lunyee 8"](http://www.lunyee.com/News_Show.php?theId=193) - light load off road
-  * [Lunyee 6"](http://lunyee.en.alibaba.com/product/60364201172-220483551/6_24v_250w_DC_brushless_electric_scooter_motor.html) - tiny in the city
+  * [Lunyee 9"](http://www.lunyee.com/News_Show.php?theId=201) - 36/48v 350/500w
+  * [Lunyee 8"](http://www.lunyee.com/News_Show.php?theId=193) - 36v 350w
 * **Batteries** - 3 x 3S(4v) LiPo cells
   * [Zippy 4Ah](http://www.hobbyking.com/hobbyking/store/__72362__ZIPPY_Compact_4000mAh_3s_40c_Lipo_Pack_US_Warehouse_.html)
   * [Multistar 5.2Ah](http://www.hobbyking.com/hobbyking/store/uh_viewItem_B.asp?idProduct=64433)
