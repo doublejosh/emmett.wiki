@@ -8,7 +8,7 @@ A wheel with an internal brushless motor keeps it elegant. Brushless motors last
   * [Lunyee 8"](http://www.lunyee.com/News_Show.php?theId=193) - 36v 350w
 
 #### Hub controller
-Brushless motors require phased power, monitored by Hall sensors. Commodity controllers will accomplish this for you. ~~Be sure to get reverse capable.~ Accomplish reverse via relays on the phase power.
+Brushless motors require phased power, monitored by Hall sensors. Commodity controllers will accomplish this for you. ~~Be sure to get reverse capable.~~ Accomplish reverse via relays on the phase power. STILL EXPERIMENTING
   * [raw board for experts](http://www.ebay.com/itm/12V-36V-500W-Brushless-Motor-Controller-Hall-Motor-Balanced-Car-Driver-Board-/271747660399?hash=item3f456c3a6f:g:AHkAAOSw-W5UvnVE)
   * [scooter controller](http://tncscooters.com/index.php?route=product/product&product_id=181)
   * [nice 36v selection - get reverse](http://www.electricscooterparts.com/speedcontrollers36volt.html) - little expensive
