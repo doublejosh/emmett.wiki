@@ -1,16 +1,19 @@
 Finding the parts is at least 1/3 of the battle. **Approx price:** $400
 
 ### Motor / Power / Body
-* **Hub controller** - Be SURE to get reverse capable!
+* **Hub motor wheel**
+A wheel with an internal brushless motor keeps it elegant. Brushless motors last much longer; it also needs to be "gearless" AKA "direct drive." An 8-11" wheel size is recommended for a standard skateboard.
+  * [Lunyee 9"](http://www.lunyee.com/News_Show.php?theId=201) - 36/48v 350/500w
+  * [Lunyee 8"](http://www.lunyee.com/News_Show.php?theId=193) - 36v 350w
+* **Hub controller**
+Brushless motors require phased power, monitored by Hall sensors. Commodity controllers will accomplish this for you. ~~Be sure to get reverse capable.~ Accomplish reverse via relays on the phase power.
   * [raw board for experts](http://www.ebay.com/itm/12V-36V-500W-Brushless-Motor-Controller-Hall-Motor-Balanced-Car-Driver-Board-/271747660399?hash=item3f456c3a6f:g:AHkAAOSw-W5UvnVE)
   * [scooter controller](http://tncscooters.com/index.php?route=product/product&product_id=181)
   * [nice 36v selection - get reverse](http://www.electricscooterparts.com/speedcontrollers36volt.html) - little expensive
   * [alibaba search](http://www.alibaba.com/trade/search?fsb=y&IndexArea=product_en&CatId=&SearchText=36v+brushless+controller+reverse)
   * [eBay search](http://www.ebay.com/sch/i.html?_from=R40&_trksid=p2050601.m570.l1313.TR0.TRC0.H0.X36v+brushless+controller+reverse.TRS0&_nkw=36v+brushless+controller+reverse&_sacat=0)
-* **Hub motor wheel** - Gearless, 8-11" hub size.
-  * [Lunyee 9"](http://www.lunyee.com/News_Show.php?theId=201) - 36/48v 350/500w
-  * [Lunyee 8"](http://www.lunyee.com/News_Show.php?theId=193) - 36v 350w
-* **Batteries** - 3 x 3S(4v) LiPo cells
+* **Batteries**
+Limited space means grouping several LiPo (lithium polymer) batteries; 3 x 3S (three cell) is recommended. Charging LiPo is more delicate/dangerous than old lead acid, but it's lighter and smaller, etc... worth it.
   * [Zippy 4Ah](http://www.hobbyking.com/hobbyking/store/__72362__ZIPPY_Compact_4000mAh_3s_40c_Lipo_Pack_US_Warehouse_.html)
   * [Multistar 5.2Ah](http://www.hobbyking.com/hobbyking/store/uh_viewItem_B.asp?idProduct=64433)
 * **Series connector** - make setup easy (optional, just solder)
