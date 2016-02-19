@@ -18,6 +18,7 @@ Finding the parts is at least 1/3 of the battle. **Approx price:** $400
   * [XT60 harness](http://www.hobbyking.com/hobbyking/store/__36974__XT60_Harness_for_2_Packs_in_Series_1pc_US_Warehouse_.html)
 * **Series charging** - fast, on-board, be careful. (recommended)
   * [Tutorial](http://neptronix.org/posts/lipotutorial.html)
+  * [9S BMS card](http://www.bestechpower.com/333v9spcmbmspcbforli-ionli-polymerbatterypack/PCM-D205.html)
   * [9S BMS card](http://www.ebay.com/itm/like/221809130907?ul_noapp=true&chn=ps&lpid=82)
   * [9S BMS card](http://bestechpower.com/333v9spcmbmspcbforli-ionli-polymerbatterypack/PCM-D124.html)
   * [10S BMS card](http://www.banggood.com/10-String-36V-Li-ion-Cell-40A-w-Balance-Battery-Protection-Module-Board-p-984595.html)
@@ -30,7 +31,7 @@ Finding the parts is at least 1/3 of the battle. **Approx price:** $400
   * [36v lipo charger search](https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#tbm=shop&q=charger+36V+lipo)
   * [3S lipo charger search](https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=3S+lipo+charger&tbm=shop)
 * **Voltage step-down/regulator** - (optional, can use controller 5v out)
-  * [DC-DC 12V-48V to 5V 1A/5W](http://www.amazon.com/Puuli-Converter-Voltage-Regulator-Waterproof/dp/B0185ES22A/ref=wl_mb_wl_huc_clickstream_2_dp)
+  * ~~[DC-DC 12V-48V to 5V 1A/5W](http://www.amazon.com/Puuli-Converter-Voltage-Regulator-Waterproof/dp/B0185ES22A/ref=wl_mb_wl_huc_clickstream_2_dp)~~ use an extra 5v +/- from controller
   * [Buck Converter 8-45V to 5V 3A](http://www.amazon.com/gp/product/B01239CWII?psc=1&redirect=true&ref_=oh_aui_detailpage_o09_s00)
   * [USB output](http://www.amazon.com/Converter-Volatge-Regulator-Transformer-Displayer/dp/B016XI9CZQ/ref=sr_1_1) - [another](http://www.ebay.com/itm/like/271961730371?ul_noapp=true&chn=ps&lpid=82)
 * **Skateboard** - room for style, get grip tape.
