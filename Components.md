@@ -25,7 +25,7 @@ Limited space means grouping several LiPo (lithium polymer) batteries; 3 x 3S (t
 Simplify with these adapters (optional, just solder).
   * [XT60 harness](http://www.hobbyking.com/hobbyking/store/__36974__XT60_Harness_for_2_Packs_in_Series_1pc_US_Warehouse_.html)
 
-#### Charging with battery management
+#### Battery management
 LiPo charging, while in series, requires ensuring cells are getting power evenly... and NOT overcharging (will result in fire, seriously). Worth the hassle for fast, on-board charging, just be careful.
   * [Tutorial](http://neptronix.org/posts/lipotutorial.html)
   * [9S BMS card](http://www.bestechpower.com/333v9spcmbmspcbforli-ionli-polymerbatterypack/PCM-D205.html)
