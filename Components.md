@@ -26,7 +26,7 @@ Simplify with these adapters (optional, just solder).
   * [XT60 harness](http://www.hobbyking.com/hobbyking/store/__36974__XT60_Harness_for_2_Packs_in_Series_1pc_US_Warehouse_.html)
 
 #### Battery management
-LiPo charging, while in series, requires ensuring cells are getting power evenly... and NOT overcharging (will result in a chemical fire, seriously). Worth the hassle for fast, on-board charging, just be careful. Carefully monitor the voltage the first few times you charge to ensure limits are working. You can charge in series without a BMS... but you MUST watch the voltage level extremely carefully.
+LiPo charging, while in series, requires ensuring cells are getting power evenly... and NOT overcharging (will result in a chemical fire, seriously). Worth the hassle for fast, on-board charging, just be careful. Carefully monitor the voltage the first few times you charge to ensure limits are working. Charging in series without a BMS will work.. but you'll be stuck checking the voltage level every 15 minutes. You can push the charge up to 39v for a 36v setup.
   * [Tutorial](http://neptronix.org/posts/lipotutorial.html)
   * [9S BMS card](http://www.bestechpower.com/333v9spcmbmspcbforli-ionli-polymerbatterypack/PCM-D205.html)
   * [9S BMS card](http://www.ebay.com/itm/like/221809130907?ul_noapp=true&chn=ps&lpid=82)
