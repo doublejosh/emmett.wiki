@@ -5,7 +5,7 @@ This is an effort to make an open-source, DIY, one-wheel, self-balancing, electr
 ## [[Adjustment variables]]
 Tweak as you learn or improve the defaults.
 ## [[Components]]
-Full parts list with links or search queries.
+Full parts list with links or search queries. ~$400 total.
 ## [[Build steps]]
 Only with a list will this happen. [Troubleshooting](https://github.com/doublejosh/emmett/wiki/Build-steps#trouble-shooting).
 
