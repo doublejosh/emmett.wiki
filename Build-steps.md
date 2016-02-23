@@ -67,8 +67,11 @@ Hill Valley wasn't built in a day.
 
 # Trouble Shooting
 **Always first**
-* Always use a multi-meter to confirm no shorts between VCC and ground anywhere.
-* Confirm the micro-controller pin you intend is connected to the sensor pin intended.
+* Use a multi-meter to confirm no shorts between VCC and ground anywhere.
+* Confirm the micro-controller pin is connected to the sensor pin intended.
+
+**Tilt angle is not level**
+  * Accelerometer manufacturing varies quite a bit. Change the `angleAdjust` and `tiltAdjust` variables to match the chip you have. Set it against a level table and use the serial monitor to see the data and discover the adjustment required.
 
 **The motor just will not spin.**
   * Sanity test your motor by connecting the two "self-learn" wires, motor will spin if connected correctly. Wires include input: power, and output: phased power, e-lock, and hall sensors.
