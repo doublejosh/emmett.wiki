@@ -56,6 +56,8 @@ Hill Valley wasn't built in a day.
 1. Cut ends off rectangular tubes.
 1. Cut/mill/drill/mount end caps.
 
+-----
+
 ### Decoration
 1. Wire/mount LED strips.
 1. Wire 36v to 12v step-down.
