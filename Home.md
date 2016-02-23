@@ -7,7 +7,7 @@ Tweak as you learn or improve the defaults.
 ## [[Components]]
 Full parts list with links or search queries.
 ## [[Build steps]]
-Only with a list will this happen. [Troubleshooting](https://github.com/doublejosh/emmett/wiki/Build-steps#trouble-shooting)
+Only with a list will this happen. [Troubleshooting](https://github.com/doublejosh/emmett/wiki/Build-steps#trouble-shooting).
 
 Still a few code frosting [issues](https://github.com/doublejosh/emmett/issues) to solve.
 
