@@ -65,8 +65,16 @@ Hill Valley wasn't built in a day.
 1. Drill/wire/mount power adjust switch.
 1. Drill/wire/mount voltage power meter.
 
-## Trouble Shooting
+# Trouble Shooting
+**Always first**
 * Always use a multi-meter to confirm no shorts between VCC and ground anywhere.
 * Confirm the micro-controller pin you intend is connected to the sensor pin intended.
-* Sanity test your motor by connecting the two "self-learn" wires, motor will spin if connected correctly; wires include: power, e-lock, and hall sensors.
-* Each manufacturer's controller will respond to a different voltage range, adjust.
+
+**The motor just will not spin.**
+  * Sanity test your motor by connecting the two "self-learn" wires, motor will spin if connected correctly. Wires include input: power, and output: phased power, e-lock, and hall sensors.
+
+**Throttle isn't making the wheel spin.**
+  * Each manufacturer's controller will respond to a different voltage range. Adjust the min and max voltage variables.
+
+**Immediately crashes in serial monitor, can be traced to the writeData() function.**
+  * If your accelerometer board was exposed to excess power and shorted out, it won't be able to communicate and will kill the program during setup.
