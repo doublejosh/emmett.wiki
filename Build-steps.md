@@ -46,12 +46,11 @@ Hill Valley wasn't built in a day.
 -----
 
 ## Still todo
-1. Spin motor on new controller.
 1. BMS wiring.
 1. Shorten motor power cord.
 1. Wire power button.
 1. Drill/mount power switch hole.
-1. Trace/cut surface metal shape.
+1. Cut surface metal shape.
 1. Cut grip tape.
 1. Mount grip tape.
 1. Cut ends off rectangular tubes.
@@ -64,6 +63,7 @@ Hill Valley wasn't built in a day.
 ### Bonus
 1. Drill/wire/mount power adjust switch.
 1. Drill/wire/mount voltage power meter.
+1. Measure/cut PVC end protectors.
 
 # Trouble Shooting
 **Always first**
