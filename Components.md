@@ -16,7 +16,7 @@ Finding the parts is at least 1/3 of the battle. **Approx price:** $400
 | Latch button | $10 |
 
 
-## Motor / Power / Body
+## Motor
 
 #### Hub motor wheel
 A wheel with an internal brushless motor keeps it elegant. Brushless motors last much longer; it also needs to be "gearless" AKA "direct drive." An 8-11" wheel size is recommended for a standard skateboard.
@@ -31,6 +31,8 @@ Brushless motors require phased power, monitored by Hall sensors. Commodity cont
   * [alibaba search](http://www.alibaba.com/trade/search?fsb=y&IndexArea=product_en&CatId=&SearchText=36v+brushless+controller+reverse)
   * [eBay search](http://www.ebay.com/sch/i.html?_from=R40&_trksid=p2050601.m570.l1313.TR0.TRC0.H0.X36v+brushless+controller+reverse.TRS0&_nkw=36v+brushless+controller+reverse&_sacat=0)
 
+## Power
+
 #### Batteries
 Limited space means grouping several LiPo (lithium polymer) batteries; 3 x 3S (three cell) for 36v is recommended. Charging LiPo is more delicate/dangerous than old lead acid, but it's lighter and smaller, etc... worth it.
   * [Zippy 4Ah](http://www.hobbyking.com/hobbyking/store/__72362__ZIPPY_Compact_4000mAh_3s_40c_Lipo_Pack_US_Warehouse_.html)
@@ -40,6 +42,12 @@ Limited space means grouping several LiPo (lithium polymer) batteries; 3 x 3S (t
 
 Simplify with these adapters (optional, just solder).
   * [XT60 harness](http://www.hobbyking.com/hobbyking/store/__36974__XT60_Harness_for_2_Packs_in_Series_1pc_US_Warehouse_.html)
+
+#### Latching Button
+Of course you need an on/off button, time for style (like an LED ring), must be rated for 36v. Careful to avoid a momentary switch.
+  * [LED ring](http://www.amazon.com/gp/product/B019WRH3OC?psc=1&redirect=true&ref_=oh_aui_detailpage_o01_s00) note: low power need
+  * [White LED ring](http://www.amazon.com/Langir-1no1nc-Latching-Illuminated-Button/dp/B00Y9IZS9W/ref=sr_1_4?s=industrial&ie=UTF8&qid=1452762705&sr=1-4&keywords=Latching+Button+Switch+36V+waterproof+-momentary) note: low power need
+  * [Plastic push](http://www.amazon.com/Locking-Waterproof-Plastic-Pushbutton-Switch/dp/B00VFY5BV8/ref=sr_1_2?s=industrial&ie=UTF8&qid=1452762705&sr=1-2&keywords=Latching+Button+Switch+36V+waterproof+-momentary)
 
 #### Battery management
 LiPo charging, while in series, requires ensuring cells are getting power evenly... and NOT overcharging (will result in a chemical fire, seriously). Worth the hassle for fast, on-board charging, just be careful. Carefully monitor the voltage the first few times you charge to ensure limits are working. Charging in series without a BMS will work.. but you'll be stuck checking the voltage level every 15 minutes. You can push the charge up to 39v for a 36v setup.
@@ -62,6 +70,8 @@ You'll need either: 36v charger for series with BMS, or one capable of doing 3S 
   * [36v lipo charger search](https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#tbm=shop&q=charger+36V+lipo)
   * [3S lipo charger search](https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=3S+lipo+charger&tbm=shop)
 
+# Body
+
 #### Skateboard
 Room for style, but recommended to get an oversize width for room. Also get grip tape.
 
@@ -69,12 +79,6 @@ Room for style, but recommended to get an oversize width for room. Also get grip
 Easiest option is one rectangular tube; minimum 2"x5" 1/8" thickness. Alternately you could use 90 degree angle rails with a cover, but it requires more construction.
   * [Angle Aluminum](http://www.onlinemetals.com/merchant.cfm?id=63&step=2&top_cat=60)
   * [Rectangular tube](https://www.onlinemetals.com/merchant.cfm?id=1269&step=2&top_cat=60)
-
-#### Latching Button
-Of course you need an on/off button, time for style (like an LED ring), must be rated for 36v. Careful to avoid a momentary switch.
-  * [LED ring](http://www.amazon.com/gp/product/B019WRH3OC?psc=1&redirect=true&ref_=oh_aui_detailpage_o01_s00) note: low power need
-  * [White LED ring](http://www.amazon.com/Langir-1no1nc-Latching-Illuminated-Button/dp/B00Y9IZS9W/ref=sr_1_4?s=industrial&ie=UTF8&qid=1452762705&sr=1-4&keywords=Latching+Button+Switch+36V+waterproof+-momentary) note: low power need
-  * [Plastic push](http://www.amazon.com/Locking-Waterproof-Plastic-Pushbutton-Switch/dp/B00VFY5BV8/ref=sr_1_2?s=industrial&ie=UTF8&qid=1452762705&sr=1-2&keywords=Latching+Button+Switch+36V+waterproof+-momentary)
 
 ## Electronics
 
