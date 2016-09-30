@@ -1,6 +1,6 @@
 Finding the parts is at least 1/3 of the battle. **Approx price:** $400
 
-|-Part-|-Price-|
+| Part | Price |
 |-----|-----|
 | Hub motor wheel | $150 |
 | Hub controller | $40 |
