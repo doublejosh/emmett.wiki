@@ -2,18 +2,18 @@ Finding the parts is at least 1/3 of the battle. **Approx price:** $400
 
 |-Part-|-Price-|
 |-----|-----|
-|-Hub motor wheel-|-$150-|
-|-Hub controller-|-$40-|
-|-Batteries-|-$100-|
-|-BMS card-|-$20-|
-|-Charger-|-$35-|
-|-Skate deck-|-$20-|
-|-Micro-controller-|-$10-|
-|-Frame-|-$50-|
-|-Accelerometer-|-$10-|
-|-Digital to Analog-|-$5-|
-|-Voltage step-down-|-$10-|
-|-Latch button-|-$10-|
+|- Hub motor wheel -|- $150 -|
+|- Hub controller -|- $40 -|
+|- Batteries -|- $100 -|
+|- BMS card -|- $20 -|
+|- Charger -|- $35 -|
+|- Skate deck -|- $20 -|
+|- Micro-controller -|- $10 -|
+|- Frame -|- $50 -|
+|- Accelerometer -|- $10 -|
+|- Digital to Analog -|- $5 -|
+|- Voltage step-down -|- $10 -|
+|- Latch button -|- $10 -|
 
 
 ## Motor / Power / Body
