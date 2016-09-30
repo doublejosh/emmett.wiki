@@ -70,7 +70,7 @@ You'll need either: 36v charger for series with BMS, or one capable of doing 3S 
   * [36v lipo charger search](https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#tbm=shop&q=charger+36V+lipo)
   * [3S lipo charger search](https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=3S+lipo+charger&tbm=shop)
 
-# Body
+## Body
 
 #### Skateboard
 Room for style, but recommended to get an oversize width for room. Also get grip tape.
