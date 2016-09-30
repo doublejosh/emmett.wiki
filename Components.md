@@ -1,5 +1,21 @@
 Finding the parts is at least 1/3 of the battle. **Approx price:** $400
 
+|-Part-|-Price-|
+|-----|-----|
+|-Hub motor wheel-|-$150-|
+|-Hub controller-|-$40-|
+|-Batteries-|-$100-|
+|-BMS card-|-$20-|
+|-Charger-|-$35-|
+|-Skate deck-|-$20-|
+|-Micro-controller-|-$10-|
+|-Frame-|-$50-|
+|-Accelerometer-|-$10-|
+|-Digital to Analog-|-$5-|
+|-Voltage step-down-|-$10-|
+|-Latch button-|-$10-|
+
+
 ## Motor / Power / Body
 
 #### Hub motor wheel
@@ -50,7 +66,7 @@ You'll need either: 36v charger for series with BMS, or one capable of doing 3S 
 Room for style, but recommended to get an oversize width for room. Also get grip tape.
 
 #### Metal frame
-easiest option is one rectangular tube; minimum 2"x5" 1/8" thickness. Alternately you could use 90 degree angle rails with a cover, but it requires more construction.
+Easiest option is one rectangular tube; minimum 2"x5" 1/8" thickness. Alternately you could use 90 degree angle rails with a cover, but it requires more construction.
   * [Angle Aluminum](http://www.onlinemetals.com/merchant.cfm?id=63&step=2&top_cat=60)
   * [Rectangular tube](https://www.onlinemetals.com/merchant.cfm?id=1269&step=2&top_cat=60)
 
