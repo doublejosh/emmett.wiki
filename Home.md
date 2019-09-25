@@ -30,8 +30,8 @@ Folks have been creating one-wheeled skateboards for a while. Here's some inspir
 
 Or you could buy one...
 
-* [One-Wheel](http://rideonewheel.com) - $1500
-* [GeoBlade](http://hoverboard.com) - $1500
+* [One-Wheel](http://rideonewheel.com) -- $950 - $1800
+* [GeoBlade](http://hoverboard.com) -- $1500
 
 -----
 
